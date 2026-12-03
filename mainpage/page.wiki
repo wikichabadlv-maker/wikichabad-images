@@ -28,13 +28,13 @@ break=no
 <div class="wcm-box">
 <div class="wcm-box-h">[[קובץ:ויקיחב״ד - סמל קריאה.png|20px|link=|alt=|class=wcm-hi]]ערך מומלץ</div>
 <div class="wcm-box-b">
-{{#invoke:דף ראשי|featured|width=200px|max=900}}
+{{#invoke:דף ראשי|featured|width=200px|max=1100}}
 </div>
 </div>
 <div class="wcm-box wcm-green">
 <div class="wcm-box-h">[[קובץ:ויקיחב״ד - סמל מידע.png|20px|link=|alt=|class=wcm-hi]]הידעת?</div>
 <div class="wcm-box-b">
-{{#invoke:דף ראשי|facts|n=4}}
+{{#invoke:דף ראשי|facts|n=6}}
 </div>
 </div>
 </div>
@@ -45,7 +45,7 @@ break=no
 <div class="wcm-day">
 <div class="wcm-leaf"><div class="wcm-leaf-m">{{#time:xjF xhxjY}}</div><div class="wcm-leaf-d">{{#time:xhxjj}}</div><div class="wcm-leaf-g">{{#time:j.n.Y}}</div></div>
 <div>
-{{#invoke:דף ראשי|today|n=5}}
+{{#invoke:דף ראשי|today|n=4}}
 </div>
 </div>
 </div>
