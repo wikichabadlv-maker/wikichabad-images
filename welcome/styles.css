@@ -116,6 +116,18 @@ html.skin-theme-clientpref-night .wcw-card { border-left-color: #54595d; border-
 html.skin-theme-clientpref-night .wcw-logo-day { display: none; }
 html.skin-theme-clientpref-night .wcw-logo-night { display: inline; }
 @media screen and (prefers-color-scheme: dark) {
+	html.skin-theme-clientpref-os .wcw, html.skin-theme-clientpref-os .wcw-title, html.skin-theme-clientpref-os .wcw-lead, html.skin-theme-clientpref-os .wcw-h, html.skin-theme-clientpref-os .wcw-note b { color: #eaecf0; }
+	html.skin-theme-clientpref-os .wcw-kicker, html.skin-theme-clientpref-os .wcw-quick, html.skin-theme-clientpref-os .wcw-step-t, html.skin-theme-clientpref-os .wcw-note, html.skin-theme-clientpref-os .wcw-topic-c, html.skin-theme-clientpref-os .wcw-glance-foot, html.skin-theme-clientpref-os .wcw-foot, html.skin-theme-clientpref-os .wcw-h-sub { color: #a2a9b1; }
+	html.skin-theme-clientpref-os .wcw-card, html.skin-theme-clientpref-os .wcw-hero-logo img { background-color: transparent; }
+	html.skin-theme-clientpref-os .wcw-glance, html.skin-theme-clientpref-os .wcw-steps { background-color: #1f2124; }
+	html.skin-theme-clientpref-os .wcw-hero, html.skin-theme-clientpref-os .wcw-card, html.skin-theme-clientpref-os .wcw-foot { border-top-color: #5f82ff; }
+	html.skin-theme-clientpref-os .wcw-foot { border-bottom-color: #5f82ff; }
+	html.skin-theme-clientpref-os .wcw-glance-h { background-color: #5f82ff; color: #101418; }
+	html.skin-theme-clientpref-os .wcw-step-n, html.skin-theme-clientpref-os .wcw-pillar-n { color: #7f9bff; }
+	html.skin-theme-clientpref-os .wcw-pillar { border-top-color: #a2a9b1; }
+	html.skin-theme-clientpref-os .wcw-h, html.skin-theme-clientpref-os .wcw-glance, html.skin-theme-clientpref-os .wcw-glance-row, html.skin-theme-clientpref-os .wcw-steps, html.skin-theme-clientpref-os .wcw-step, html.skin-theme-clientpref-os .wcw-topics, html.skin-theme-clientpref-os .wcw-topic { border-color: #54595d; }
+	html.skin-theme-clientpref-os .wcw-hero { border-bottom-color: #54595d; }
+	html.skin-theme-clientpref-os .wcw-card { border-left-color: #54595d; border-right-color: #54595d; border-bottom-color: #54595d; }
 	html.skin-theme-clientpref-os .wcw-logo-day { display: none; }
 	html.skin-theme-clientpref-os .wcw-logo-night { display: inline; }
 }
