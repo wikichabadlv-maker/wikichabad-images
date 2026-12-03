@@ -1,25 +1,25 @@
-.wcm, .wcm-title, .wcm-sub, .wcm-box-h, .wcm-date-h, .wcm-leaf-d, .wcm-tl-h { color: #eaecf0; }
-.wcm-date, .wcm-quick, .wcm-cat-n, .wcm-leaf-g, .wcm-tl-k { color: #a2a9b1; }
-.wcm-head { background-color: #16191d; border-color: #54595d; border-top-color: #5f82ff; }
-.wcm-cats { background-color: #101418; border-color: #54595d; }
-.wcm-cat { border-color: #3a3f45; }
-.wcm-box { background-color: #16191d; border-color: #3a3f45; }
-.wcm-box-h { background-color: #1f2a3d; border-bottom-color: #3a3f45; }
-.wcm-green > .wcm-box-h { background-color: #1c3328; }
-.wcm-sand > .wcm-box-h { background-color: #3a2c1d; }
-.wcm-lilac > .wcm-box-h { background-color: #2c2540; }
-.wcm-rose > .wcm-box-h { background-color: #3d1f2c; }
-.wcm-fact { border-bottom-color: #2a3a32; }
-.wcm-fact::before { background-color: #5fbf8f; }
-.wcm-feat-img, .wcm-pic-img img { background-color: #101418; border-color: #54595d; }
-.wcm-leaf { background-color: #101418; border-color: #54595d; }
-.wcm-leaf-m { background-color: #8a4622; }
-.wcm-tl { background-color: #1f2124; border-color: #54595d; }
-.wcm-tl-in { background-color: #101418; border-color: #54595d; }
-.wcm-tl-row:nth-child(even) .wcm-tl-t { background-color: #16191d; }
-.wcm-tl-t, .wcm-tl-ax .wcm-tl-t { border-color: #54595d; }
-.wcm-tl-b { background-color: #5f82ff; color: #101418; }
-.wcm-tl-k::before { background-color: #54595d; }
+.wcm, .wcm-title, .wcm-lead, .wcm-sec-h, .wcm-today-m, .wcm-hero-pic .wcm-pic-cap { color: #eaecf0; }
+.wcm-quick, .wcm-topic-n, .wcm-today-m small, .wcm-tl-k, .wcm-tl-cap { color: #a2a9b1; }
+.wcm-kicker, .wcm-pic-k { color: #7f9bff; }
+.wcm-hero { background-color: #16191d; border-color: #54595d; border-top-color: #5f82ff; }
+.wcm-hero-pic .wcm-pic-cap { background-color: #101418; border-top-color: #54595d; }
+.wcm-topic, .wcm-sec, .wcm-tl-body { background-color: #101418; border-color: #54595d; }
+.wcm-topic-in { border-top-color: #54595d; }
+.wcm-blk-year { background-color: #3553c9; }
+.wcm-sec { border-top-color: #5f82ff; }
+.wcm-c-green { border-top-color: #5fbf8f; }
+.wcm-c-sand { border-top-color: #d08a5c; }
+.wcm-c-lilac { border-top-color: #a58ad8; }
+.wcm-sec-h, .wcm-sub-h, .wcm-today-d, .wcm-fact, .wcm-mini, .wcm-feat-media { border-color: #3a3f45; }
+.wcm-feat-media, .wcm-mini-img { background-color: #1f2124; }
+.wcm-today-big { color: #d08a5c; }
+.wcm-today li { border-inline-start-color: #4a3a2c; }
+.wcm-today li::before { background-color: #d08a5c; }
+.wcm-fact-n { color: #5fbf8f; }
+.wcm-tl-tr, .wcm-tl-ax { border-color: #54595d; }
+.wcm-tl-g { border-left-color: #3a3f45; }
+.wcm-tl-b, .wcm-tl-i { background-color: #8a6fc4; color: #101418; }
+.wcm-tl-r:last-of-type .wcm-tl-b { background-color: #5f82ff; }
 .wcm-nav { background-color: #16191d; border-color: #54595d; }
 .wcm-nav-h { background-color: #263056; }
 .wcm-nav-g { background-color: #1f2a3d; }

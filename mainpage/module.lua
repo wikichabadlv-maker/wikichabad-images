@@ -88,28 +88,66 @@ function p.featured(frame)
 	end
 	local text = unredlink(shorten(lead(content) or '', tonumber(frame.args.max) or 950))
 	local out = {}
+	table.insert(out, '<div class="wcm-feat">')
 	if img then
-		table.insert(out, '[[קובץ:' .. img .. '|' .. (frame.args.width or '170px') .. '|link=' .. title .. '|alt=' .. title .. '|class=wcm-feat-img]]')
+		table.insert(out, '<div class="wcm-feat-media">[[קובץ:' .. img .. '|' .. (frame.args.width or '320px') .. '|link=' .. title .. '|alt=' .. title .. ']]</div>')
 	end
+	table.insert(out, '<div class="wcm-feat-body">')
 	table.insert(out, '<div class="wcm-feat-name">[[' .. title .. ']]</div>')
 	table.insert(out, '<div class="wcm-feat-text">' .. text .. '</div>')
 	table.insert(out, '<div class="wcm-more">[[' .. title .. '|להמשך הערך ←]]</div>')
+	table.insert(out, '</div></div>')
 	return table.concat(out, '\n')
+end
+
+-- עוד ערכים מומלצים: הערכים הבאים ברשימה, כאריחים קטנים
+function p.more(frame)
+	local n = tonumber(frame.args.n) or 3
+	local out = {}
+	for k = 1, n do
+		local title = pick(data.featured, k)
+		local t = mw.title.new(title)
+		local content = t and t:getContent()
+		if content then
+			local img = infobox(content, 'תמונה')
+			if img and img:find('{{', 1, true) then img = nil end
+			if not img then img = content:match('%[%[קובץ:([^|%]]+)') end
+			local cell = '<div class="wcm-mini">'
+			if img then
+				cell = cell .. '<div class="wcm-mini-img">[[קובץ:' .. img .. '|x120px|link=' .. title .. '|alt=]]</div>'
+			end
+			cell = cell .. '<div class="wcm-mini-t">[[' .. title .. ']]</div></div>'
+			table.insert(out, cell)
+		end
+	end
+	return '<div class="wcm-minis">' .. table.concat(out, '') .. '</div>'
+end
+
+local function isLandscape(img)
+	local f = mw.title.new('קובץ:' .. img)
+	local ok, w, h = pcall(function() return f.file.width, f.file.height end)
+	return ok and w and h and w > h * 1.15
 end
 
 -- תמונה נבחרת: התמונה הראשית של ערך והכיתוב שלה
 function p.picture(frame)
-	local title = pick(data.pictures, 3)
-	local t = mw.title.new(title)
-	local content = t and t:getContent()
-	if not content then return '' end
-	local img = infobox(content, 'תמונה')
-	local cap = infobox(content, 'כיתוב') or ''
-	if img and img:find('{{', 1, true) then img = nil end
-	if not img then return '' end
-	cap = clean(cap)
-	return '<div class="wcm-pic-img">[[קובץ:' .. img .. '|' .. (frame.args.width or '520px') .. '|link=' .. title .. '|alt=' .. cap .. ']]</div>\n'
-		.. '<div class="wcm-pic-cap">' .. cap .. '. מתוך הערך [[' .. title .. ']].</div>'
+	local hero = frame.args.mode == 'hero'
+	local n = #data.pictures
+	for k = 0, n - 1 do
+		local title = pick(data.pictures, 3 + k)
+		local t = mw.title.new(title)
+		local content = t and t:getContent()
+		if content then
+			local img = infobox(content, 'תמונה')
+			if img and img:find('{{', 1, true) then img = nil end
+			if img and (not hero or isLandscape(img)) then
+				local cap = clean(infobox(content, 'כיתוב') or '')
+				return '<div class="wcm-pic-img">[[קובץ:' .. img .. '|' .. (frame.args.width or '520px') .. '|link=' .. title .. '|alt=' .. cap .. ']]</div>\n'
+					.. '<div class="wcm-pic-cap"><span class="wcm-pic-k">תמונה נבחרת</span> ' .. unredlink(cap) .. '. מתוך הערך [[' .. title .. ']].</div>'
+			end
+		end
+	end
+	return ''
 end
 
 -- היום בלוח העברי
@@ -155,9 +193,9 @@ function p.facts(frame)
 	local start = (dayIndex() * n) % #list
 	local out = {}
 	for i = 0, n - 1 do
-		table.insert(out, '<div class="wcm-fact">' .. list[((start + i) % #list) + 1] .. '</div>')
+		table.insert(out, '<div class="wcm-fact"><span class="wcm-fact-n">' .. (i + 1) .. '</span><div class="wcm-fact-t">' .. list[((start + i) % #list) + 1] .. '</div></div>')
 	end
-	return table.concat(out, '\n')
+	return '<div class="wcm-facts">' .. table.concat(out, '\n') .. '</div>'
 end
 
 return p
