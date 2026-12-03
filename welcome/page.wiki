@@ -35,10 +35,7 @@ break=no
 
 האנציקלופדיה פתוחה לכל. כל קורא רשאי לתקן טעות, להשלים פרט חסר או להוסיף מקור, וכל שינוי נשמר ב'''היסטוריית הגרסאות''' של הדף: אפשר תמיד לראות מה שונה, מתי ובידי מי, ולשחזר גרסה קודמת בעת הצורך.
 
-<div class="wcw-facts">
-<div class="wcw-fact"><span class="wcw-fact-n">{{NUMBEROFARTICLES}}</span><span class="wcw-fact-l">ערכים</span></div>
-<div class="wcw-fact"><span class="wcw-fact-n">{{NUMBEROFFILES}}</span><span class="wcw-fact-l">קבצים ותמונות</span></div>
-<div class="wcw-fact"><span class="wcw-fact-n">{{NUMBEROFEDITS}}</span><span class="wcw-fact-l">עריכות</span></div>
+כיום יש בוויקיחב״ד '''{{NUMBEROFARTICLES}} ערכים''' ו־{{NUMBEROFFILES}} קבצים, והם נערכו {{NUMBEROFEDITS}} פעמים.
 </div>
 </div>
 <div class="wcw-fig wcw-chart">
@@ -172,12 +169,17 @@ break=no
 </div>
 </div>
 
-<div class="wcw-box wcw-blue" id="עזרה">
+<div class="wcw-box wcw-rose" id="עזרה">
 <div class="wcw-box-h">שאלות ועזרה</div>
 <div class="wcw-box-b">
 יש לכם שאלה על ערך מסוים? כתבו אותה בדף השיחה של הערך, ועורכים אחרים ישיבו לכם שם. לשאלות כלליות, להצעות ולדיווח על תקלות אפשר לפנות אל [[שיחת משתמש:הנהלה|הנהלת ויקיחב״ד]]. כדי לקבל הודעות, לעקוב אחרי ערכים ולצבור היסטוריית עריכות משלכם, מומלץ [[Special:CreateAccount|להירשם לאתר]]. ההרשמה חינמית ואורכת דקה.
 </div>
 </div>
 
-<div class="wcw-foot">[[עמוד ראשי]] · [[Special:Random|ערך אקראי]] · [[Special:AllPages|כל הערכים]] · [[Special:RecentChanges|שינויים אחרונים]] · [[Special:CreateAccount|הרשמה]]</div>
+<div class="wcw-nav">
+<div class="wcw-nav-h">ויקיחב״ד: ניווט מהיר</div>
+<div class="wcw-nav-r"><div class="wcw-nav-g">קריאה</div><div class="wcw-nav-l">[[עמוד ראשי]] · [[Special:Random|ערך אקראי]] · [[Special:AllPages|כל הערכים]] · [[Special:Categories|קטגוריות]] · [[Special:Search|חיפוש מתקדם]]</div></div>
+<div class="wcw-nav-r"><div class="wcw-nav-g">השתתפות</div><div class="wcw-nav-l">[[#עריכה|מדריך עריכה]] · [[#מבנה|מבנה הערך]] · [[#עקרונות|עקרונות היסוד]] · [[ויקיחב״ד:ארגז חול|ארגז חול]] · [[:קטגוריה:ערכים הדורשים מקור|ערכים הדורשים מקור]]</div></div>
+<div class="wcw-nav-r"><div class="wcw-nav-g">קהילה</div><div class="wcw-nav-l">[[Special:RecentChanges|שינויים אחרונים]] · [[Special:NewPages|דפים חדשים]] · [[שיחת משתמש:הנהלה|פנייה להנהלה]] · [[Special:CreateAccount|הרשמה]] · [[Special:UserLogin|כניסה]]</div></div>
+</div>
 </div>

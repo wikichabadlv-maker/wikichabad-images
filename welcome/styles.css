@@ -2,10 +2,10 @@
 .wcw { color: #202122; font-size: 15.5px; line-height: 1.65; max-width: 1080px; margin: 0.4em auto 1.5em; }
 .wcw a.external { background-image: none; padding: 0; }
 .wcw p { margin: 0 0 0.75em; }
-.wcw-serif, .wcw-title, .wcw-h, .wcw-card-h, .wcw-pillar-n, .wcw-step-n { font-family: "Frank Ruhl Libre", "David Libre", "Taamey Frank CLM", David, "Times New Roman", serif; }
+.wcw-serif, .wcw-title, .wcw-h, .wcw-card-h, .wcw-pillar-n, .wcw-step-n { font-family: "Linux Libertine", "Georgia", "Times", "Source Serif Pro", serif; }
 
 /* פתיח */
-.wcw-hero { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 36px; align-items: center; border-top: 4px solid #1a3ec2; border-bottom: 1px solid #c8ccd1; padding: 30px 4px 28px; }
+.wcw-hero { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 36px; align-items: center; border: 1px solid #c8ccd1; border-top: 4px solid #1a3ec2; background-color: #f8f9fa; padding: 24px 26px 22px; }
 .wcw-kicker { font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: #54595d; }
 .wcw-title { font-size: 46px; font-weight: 700; line-height: 1.12; margin: 6px 0 12px; color: #202122; }
 .wcw-lead { font-size: 18px; line-height: 1.6; color: #202122; max-width: 40em; }
@@ -33,7 +33,7 @@
 
 /* תיבות בסגנון העמוד הראשי של ויקיפדיה */
 .wcw-box { margin-top: 22px; border: 1px solid #cedff2; background-color: #f5faff; }
-.wcw-box-h { font-family: "Frank Ruhl Libre", "David Libre", David, "Times New Roman", serif; font-size: 22px; font-weight: 700; padding: 5px 14px 4px; background-color: #cedff2; border-bottom: 1px solid #a7c1e0; color: #202122; }
+.wcw-box-h { font-family: "Linux Libertine", "Georgia", "Times", "Source Serif Pro", serif; font-size: 22px; font-weight: 700; padding: 5px 14px 4px; background-color: #cedff2; border-bottom: 1px solid #a7c1e0; color: #202122; }
 .wcw-box-b { padding: 14px 16px 10px; }
 .wcw-green { border-color: #cef2e0; background-color: #f5fffa; }
 .wcw-green > .wcw-box-h { background-color: #cef2e0; border-bottom-color: #9fd6b9; }
@@ -41,6 +41,9 @@
 .wcw-sand > .wcw-box-h { background-color: #f2e0ce; border-bottom-color: #dcc0a2; }
 .wcw-lilac { border-color: #ddcef2; background-color: #faf5ff; }
 .wcw-lilac > .wcw-box-h { background-color: #ddcef2; border-bottom-color: #c0a8e0; }
+
+.wcw-rose { border-color: #f2cedd; background-color: #fff5fa; }
+.wcw-rose > .wcw-box-h { background-color: #f2cedd; border-bottom-color: #dca8bf; }
 
 /* מסגרת תרשים בסגנון "thumb" */
 .wcw-fig { border: 1px solid #c8ccd1; background-color: #f8f9fa; padding: 4px; }
@@ -50,11 +53,11 @@
 /* מהי + תרשים עמודות */
 .wcw-about { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 26px; align-items: start; }
 .wcw-about-text p { font-size: 16px; }
-.wcw-facts { display: flex; gap: 0; margin-top: 12px; border-top: 1px solid #cedff2; }
-.wcw-fact { flex: 1 1 0; padding: 10px 6px 0; text-align: center; border-inline-start: 1px solid #cedff2; }
-.wcw-fact:first-child { border-inline-start: 0; }
-.wcw-fact-n { display: block; font-family: "Frank Ruhl Libre", "David Libre", David, serif; font-size: 30px; font-weight: 700; line-height: 1.1; color: #1a3ec2; font-variant-numeric: tabular-nums; }
-.wcw-fact-l { display: block; font-size: 13px; color: #54595d; }
+.wcw-xfacts { display: flex; gap: 0; margin-top: 12px; border-top: 1px solid #cedff2; }
+.wcw-xfact { flex: 1 1 0; padding: 10px 6px 0; text-align: center; border-inline-start: 1px solid #cedff2; }
+.wcw-xfact:first-child { border-inline-start: 0; }
+.wcw-xfact-n { display: block; font-family: "Linux Libertine", "Georgia", "Times", "Source Serif Pro", serif; font-size: 30px; font-weight: 700; line-height: 1.1; color: #1a3ec2; font-variant-numeric: tabular-nums; }
+.wcw-xfact-l { display: block; font-size: 13px; color: #54595d; }
 .wcw-chart-t { font-weight: 700; font-size: 14px; margin-bottom: 8px; text-align: center; }
 .wcw-bar { display: grid; grid-template-columns: 64px minmax(0, 1fr); align-items: center; gap: 8px; margin: 5px 0; font-size: 13px; }
 .wcw-bar-l { text-align: end; white-space: nowrap; }
@@ -68,20 +71,20 @@
 /* תרשים מבנה הערך */
 .wcw-anat { display: grid; grid-template-columns: 380px minmax(0, 1fr); gap: 26px; align-items: start; }
 .wcw-mock { font-size: 12px; line-height: 1.5; position: relative; }
-.wcw-mock-title { font-family: "Frank Ruhl Libre", "David Libre", David, serif; font-size: 22px; font-weight: 700; border-bottom: 1px solid #a2a9b1; padding-bottom: 2px; }
+.wcw-mock-title { font-family: "Linux Libertine", "Georgia", "Times", "Source Serif Pro", serif; font-size: 22px; font-weight: 700; border-bottom: 1px solid #a2a9b1; padding-bottom: 2px; }
 .wcw-mock-sub { font-size: 11.5px; color: #54595d; margin: 2px 0 8px; }
 .wcw-mock-box { float: left; width: 112px; margin: 0 10px 6px 0; border: 1px solid #a2a9b1; background-color: #f8f9fa; padding: 0 0 6px; text-align: center; font-size: 11px; position: relative; }
 .wcw-mock-box-h { background-color: #1a3ec2; color: #ffffff; font-weight: 700; padding: 2px 4px; margin-bottom: 4px; }
 .wcw-mock-box img { border: 1px solid #c8ccd1; }
 .wcw-mock-row { height: 5px; background-color: #d5d9de; margin: 6px 8px 0; }
 .wcw-mock-lead { margin-bottom: 4px; }
-.wcw-mock-h { font-family: "Frank Ruhl Libre", "David Libre", David, serif; font-weight: 700; font-size: 14.5px; border-bottom: 1px solid #c8ccd1; margin: 9px 0 4px; }
+.wcw-mock-h { font-family: "Linux Libertine", "Georgia", "Times", "Source Serif Pro", serif; font-weight: 700; font-size: 14.5px; border-bottom: 1px solid #c8ccd1; margin: 9px 0 4px; }
 .wcw-ln { display: block; height: 6px; background-color: #dfe3e8; margin: 5px 0; }
 .wcw-ln-in { display: inline-block; vertical-align: middle; margin: 0; }
 .wcw-l100 { width: 100%; } .wcw-l95 { width: 95%; } .wcw-l90 { width: 90%; } .wcw-l80 { width: 80%; } .wcw-l70 { width: 70%; } .wcw-l60 { width: 60%; } .wcw-l50 { width: 50%; }
 .wcw-mock-ref { font-size: 11px; color: #54595d; }
 .wcw-mock-cats { clear: both; margin-top: 10px; border: 1px solid #c8ccd1; background-color: #f8f9fa; padding: 3px 6px; font-size: 11px; }
-.wcw-tag { display: inline-block; min-width: 18px; height: 18px; line-height: 18px; margin-inline-end: 6px; text-align: center; font-size: 11.5px; font-weight: 700; font-family: Arial, sans-serif; color: #ffffff; background-color: #b0702e; vertical-align: 2px; }
+.wcw-tag { display: inline-block; min-width: 18px; height: 18px; line-height: 18px; margin-inline-end: 6px; text-align: center; font-size: 11.5px; font-weight: 700; font-family: sans-serif; color: #ffffff; background-color: #b0702e; vertical-align: 2px; }
 .wcw-mock-box .wcw-tag { position: absolute; top: -9px; right: -9px; margin: 0; }
 .wcw-anat-legend { font-size: 14.5px; }
 .wcw-leg { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 6px; margin-bottom: 9px; }
@@ -91,7 +94,7 @@
 .wcw-flow { display: flex; align-items: stretch; }
 .wcw-node { flex: 1 1 0; border: 1px solid #a2a9b1; background-color: #f8f9fa; padding: 8px 10px; text-align: center; }
 .wcw-node-end { border-color: #1a3ec2; background-color: #eaf3ff; }
-.wcw-node-n { font-family: "Frank Ruhl Libre", "David Libre", David, serif; font-size: 24px; font-weight: 700; line-height: 1; color: #1a3ec2; }
+.wcw-node-n { font-family: "Linux Libertine", "Georgia", "Times", "Source Serif Pro", serif; font-size: 24px; font-weight: 700; line-height: 1; color: #1a3ec2; }
 .wcw-node-h { font-weight: 700; font-size: 14.5px; margin: 4px 0 2px; }
 .wcw-node-t { font-size: 12.5px; line-height: 1.45; color: #54595d; }
 .wcw-arr { flex: 0 0 22px; position: relative; }
@@ -123,8 +126,16 @@
 .wcw-note b { color: #202122; }
 
 /* עקרונות היסוד */
-.wcw-pillars { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px; }
-.wcw-pillar { border-top: 1px solid #202122; padding-top: 10px; }
+.wcw-pillars { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.wcw-pillar { border: 1px solid #c8ccd1; border-top: 4px solid #1a3ec2; background-color: #f5faff; padding: 10px 12px 12px; }
+.wcw-pillar:nth-child(2) { border-top-color: #3a7d5c; background-color: #f5fffa; }
+.wcw-pillar:nth-child(3) { border-top-color: #b0702e; background-color: #fffaf5; }
+.wcw-pillar:nth-child(4) { border-top-color: #7a5aa8; background-color: #faf5ff; }
+.wcw-pillar:nth-child(5) { border-top-color: #a83a5a; background-color: #fff5f8; }
+.wcw-pillar:nth-child(2) .wcw-pillar-n { color: #3a7d5c; }
+.wcw-pillar:nth-child(3) .wcw-pillar-n { color: #b0702e; }
+.wcw-pillar:nth-child(4) .wcw-pillar-n { color: #7a5aa8; }
+.wcw-pillar:nth-child(5) .wcw-pillar-n { color: #a83a5a; }
 .wcw-pillar-n { font-size: 34px; font-weight: 700; line-height: 1; color: #1a3ec2; }
 .wcw-pillar-h { font-weight: 700; font-size: 16px; margin: 8px 0 4px; }
 .wcw-pillar-t { font-size: 14px; line-height: 1.6; }
@@ -140,7 +151,7 @@
 .wcw-topic-t { font-size: 13.5px; line-height: 1.5; margin-top: 3px; }
 .wcw-leaf { height: 130px; box-sizing: border-box; border-bottom: 1px solid #c8ccd1; background-color: #f8f9fa; text-align: center; padding-top: 12px; }
 .wcw-leaf-top { display: inline-block; min-width: 92px; background-color: #8b1e1e; color: #ffffff; font-size: 12.5px; font-weight: 700; padding: 1px 8px; }
-.wcw-leaf-d { font-family: "Frank Ruhl Libre", "David Libre", David, serif; font-size: 50px; font-weight: 700; line-height: 1.1; color: #202122; }
+.wcw-leaf-d { font-family: "Linux Libertine", "Georgia", "Times", "Source Serif Pro", serif; font-size: 50px; font-weight: 700; line-height: 1.1; color: #202122; }
 .wcw-leaf-m { font-size: 13px; color: #54595d; }
 .wcw-leaf-y .wcw-leaf-top { background-color: #3a7d5c; }
 .wcw-leaf-y .wcw-leaf-d { font-size: 42px; margin-top: 4px; }
@@ -150,6 +161,14 @@
 .wcw-tree-h { width: 140px; height: 12px; margin: 0 auto; border: 2px solid #72777d; border-bottom: 0; }
 .wcw-tree-row { display: flex; justify-content: space-between; width: 194px; margin: 0 auto; }
 .wcw-tree-b { width: 50px; height: 22px; border: 2px solid #a2a9b1; background-color: #ffffff; }
+
+/* תבנית ניווט בתחתית */
+.wcw-nav { margin-top: 26px; border: 1px solid #a2a9b1; background-color: #fdfdfd; padding: 2px; font-size: 14px; }
+.wcw-nav-h { background-color: #ccd2f5; text-align: center; font-weight: 700; padding: 3px 8px; }
+.wcw-nav-r { display: grid; grid-template-columns: 130px minmax(0, 1fr); margin-top: 2px; }
+.wcw-nav-g { background-color: #dde2fa; font-weight: 700; padding: 3px 10px; text-align: start; }
+.wcw-nav-l { padding: 3px 10px; background-color: #ffffff; }
+.wcw-nav-r:nth-child(odd) .wcw-nav-l { background-color: #f7f7f7; }
 
 /* שורת סיום */
 .wcw-foot { margin-top: 28px; padding: 12px 4px; border-top: 1px solid #c8ccd1; border-bottom: 4px solid #1a3ec2; font-size: 14.5px; text-align: center; color: #54595d; }
@@ -188,7 +207,7 @@
 
 /* מצב כהה */
 html.skin-theme-clientpref-night .wcw, html.skin-theme-clientpref-night .wcw-title, html.skin-theme-clientpref-night .wcw-lead, html.skin-theme-clientpref-night .wcw-h, html.skin-theme-clientpref-night .wcw-box-h, html.skin-theme-clientpref-night .wcw-note b, html.skin-theme-clientpref-night .wcw-fig-cap, html.skin-theme-clientpref-night .wcw-leaf-d { color: #eaecf0; }
-html.skin-theme-clientpref-night .wcw-kicker, html.skin-theme-clientpref-night .wcw-quick, html.skin-theme-clientpref-night .wcw-note, html.skin-theme-clientpref-night .wcw-topic-c, html.skin-theme-clientpref-night .wcw-foot, html.skin-theme-clientpref-night .wcw-fact-l, html.skin-theme-clientpref-night .wcw-bar-n, html.skin-theme-clientpref-night .wcw-mock-sub, html.skin-theme-clientpref-night .wcw-mock-ref, html.skin-theme-clientpref-night .wcw-node-t, html.skin-theme-clientpref-night .wcw-leaf-m, html.skin-theme-clientpref-night .wcw-loop span { color: #a2a9b1; }
+html.skin-theme-clientpref-night .wcw-kicker, html.skin-theme-clientpref-night .wcw-quick, html.skin-theme-clientpref-night .wcw-note, html.skin-theme-clientpref-night .wcw-topic-c, html.skin-theme-clientpref-night .wcw-foot, html.skin-theme-clientpref-night .wcw-xfact-l, html.skin-theme-clientpref-night .wcw-bar-n, html.skin-theme-clientpref-night .wcw-mock-sub, html.skin-theme-clientpref-night .wcw-mock-ref, html.skin-theme-clientpref-night .wcw-node-t, html.skin-theme-clientpref-night .wcw-leaf-m, html.skin-theme-clientpref-night .wcw-loop span { color: #a2a9b1; }
 html.skin-theme-clientpref-night .wcw-box { background-color: #16191d; border-color: #3a3f45; }
 html.skin-theme-clientpref-night .wcw-box-h { background-color: #1f2a3d; border-bottom-color: #3a3f45; }
 html.skin-theme-clientpref-night .wcw-green > .wcw-box-h { background-color: #1c3328; }
@@ -202,16 +221,23 @@ html.skin-theme-clientpref-night .wcw-node-end { background-color: #1f2a3d; bord
 html.skin-theme-clientpref-night .wcw-hero { border-top-color: #5f82ff; border-bottom-color: #54595d; }
 html.skin-theme-clientpref-night .wcw-card { border-top-color: #5f82ff; }
 html.skin-theme-clientpref-night .wcw-foot { border-top-color: #54595d; border-bottom-color: #5f82ff; }
-html.skin-theme-clientpref-night .wcw-fact-n, html.skin-theme-clientpref-night .wcw-node-n, html.skin-theme-clientpref-night .wcw-pillar-n { color: #7f9bff; }
+html.skin-theme-clientpref-night .wcw-xfact-n, html.skin-theme-clientpref-night .wcw-node-n, html.skin-theme-clientpref-night .wcw-pillar-n { color: #7f9bff; }
 html.skin-theme-clientpref-night .wcw-bar-f, html.skin-theme-clientpref-night .wcw-mock-box-h { background-color: #5f82ff; }
 html.skin-theme-clientpref-night .wcw-pillar { border-top-color: #a2a9b1; }
 html.skin-theme-clientpref-night .wcw-ln, html.skin-theme-clientpref-night .wcw-mock-row { background-color: #3a3f45; }
 html.skin-theme-clientpref-night .wcw-tree-a, html.skin-theme-clientpref-night .wcw-tree-b { background-color: #101418; }
 html.skin-theme-clientpref-night .wcw-logo-day { display: none; }
 html.skin-theme-clientpref-night .wcw-logo-night { display: inline; }
+html.skin-theme-clientpref-night .wcw-hero { background-color: #16191d; }
+html.skin-theme-clientpref-night .wcw-pillar { background-color: #16191d; border-color: #54595d; }
+html.skin-theme-clientpref-night .wcw-rose > .wcw-box-h { background-color: #3d1f2c; }
+html.skin-theme-clientpref-night .wcw-nav { background-color: #16191d; border-color: #54595d; }
+html.skin-theme-clientpref-night .wcw-nav-h { background-color: #263056; }
+html.skin-theme-clientpref-night .wcw-nav-g { background-color: #1f2a3d; }
+html.skin-theme-clientpref-night .wcw-nav-l { background-color: #101418; }
 @media screen and (prefers-color-scheme: dark) {
 	html.skin-theme-clientpref-os .wcw, html.skin-theme-clientpref-os .wcw-title, html.skin-theme-clientpref-os .wcw-lead, html.skin-theme-clientpref-os .wcw-h, html.skin-theme-clientpref-os .wcw-box-h, html.skin-theme-clientpref-os .wcw-note b, html.skin-theme-clientpref-os .wcw-fig-cap, html.skin-theme-clientpref-os .wcw-leaf-d { color: #eaecf0; }
-	html.skin-theme-clientpref-os .wcw-kicker, html.skin-theme-clientpref-os .wcw-quick, html.skin-theme-clientpref-os .wcw-note, html.skin-theme-clientpref-os .wcw-topic-c, html.skin-theme-clientpref-os .wcw-foot, html.skin-theme-clientpref-os .wcw-fact-l, html.skin-theme-clientpref-os .wcw-bar-n, html.skin-theme-clientpref-os .wcw-mock-sub, html.skin-theme-clientpref-os .wcw-mock-ref, html.skin-theme-clientpref-os .wcw-node-t, html.skin-theme-clientpref-os .wcw-leaf-m, html.skin-theme-clientpref-os .wcw-loop span { color: #a2a9b1; }
+	html.skin-theme-clientpref-os .wcw-kicker, html.skin-theme-clientpref-os .wcw-quick, html.skin-theme-clientpref-os .wcw-note, html.skin-theme-clientpref-os .wcw-topic-c, html.skin-theme-clientpref-os .wcw-foot, html.skin-theme-clientpref-os .wcw-xfact-l, html.skin-theme-clientpref-os .wcw-bar-n, html.skin-theme-clientpref-os .wcw-mock-sub, html.skin-theme-clientpref-os .wcw-mock-ref, html.skin-theme-clientpref-os .wcw-node-t, html.skin-theme-clientpref-os .wcw-leaf-m, html.skin-theme-clientpref-os .wcw-loop span { color: #a2a9b1; }
 	html.skin-theme-clientpref-os .wcw-box { background-color: #16191d; border-color: #3a3f45; }
 	html.skin-theme-clientpref-os .wcw-box-h { background-color: #1f2a3d; border-bottom-color: #3a3f45; }
 	html.skin-theme-clientpref-os .wcw-green > .wcw-box-h { background-color: #1c3328; }
@@ -225,11 +251,19 @@ html.skin-theme-clientpref-night .wcw-logo-night { display: inline; }
 	html.skin-theme-clientpref-os .wcw-hero { border-top-color: #5f82ff; border-bottom-color: #54595d; }
 	html.skin-theme-clientpref-os .wcw-card { border-top-color: #5f82ff; }
 	html.skin-theme-clientpref-os .wcw-foot { border-top-color: #54595d; border-bottom-color: #5f82ff; }
-	html.skin-theme-clientpref-os .wcw-fact-n, html.skin-theme-clientpref-os .wcw-node-n, html.skin-theme-clientpref-os .wcw-pillar-n { color: #7f9bff; }
+	html.skin-theme-clientpref-os .wcw-xfact-n, html.skin-theme-clientpref-os .wcw-node-n, html.skin-theme-clientpref-os .wcw-pillar-n { color: #7f9bff; }
 	html.skin-theme-clientpref-os .wcw-bar-f, html.skin-theme-clientpref-os .wcw-mock-box-h { background-color: #5f82ff; }
 	html.skin-theme-clientpref-os .wcw-pillar { border-top-color: #a2a9b1; }
 	html.skin-theme-clientpref-os .wcw-ln, html.skin-theme-clientpref-os .wcw-mock-row { background-color: #3a3f45; }
 	html.skin-theme-clientpref-os .wcw-tree-a, html.skin-theme-clientpref-os .wcw-tree-b { background-color: #101418; }
 	html.skin-theme-clientpref-os .wcw-logo-day { display: none; }
 	html.skin-theme-clientpref-os .wcw-logo-night { display: inline; }
+	html.skin-theme-clientpref-os .wcw-hero { background-color: #16191d; }
+	html.skin-theme-clientpref-os .wcw-pillar { background-color: #16191d; border-color: #54595d; }
+	html.skin-theme-clientpref-os .wcw-rose > .wcw-box-h { background-color: #3d1f2c; }
+	html.skin-theme-clientpref-os .wcw-nav { background-color: #16191d; border-color: #54595d; }
+	html.skin-theme-clientpref-os .wcw-nav-h { background-color: #263056; }
+	html.skin-theme-clientpref-os .wcw-nav-g { background-color: #1f2a3d; }
+	html.skin-theme-clientpref-os .wcw-nav-l { background-color: #101418; }
 }
+html.skin-theme-clientpref-night .wcw-pillar { border-top-color: #5f82ff; }
