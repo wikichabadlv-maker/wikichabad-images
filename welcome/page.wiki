@@ -9,7 +9,7 @@
 type=search
 placeholder=חיפוש ערך בוויקיחב״ד
 width=36
-searchbuttonlabel=חיפוש
+buttonlabel=חיפוש
 break=no
 </inputbox></div>
 <div class="wcw-quick">[[עמוד ראשי]] · [[Special:Random|ערך אקראי]] · [[Special:AllPages|כל הערכים]] · [[Special:RecentChanges|שינויים אחרונים]]</div>
@@ -54,7 +54,7 @@ break=no
 <div class="wcw-card">
 <div class="wcw-card-top">[[קובץ:ויקיחב״ד - סמל עריכה.png|26px|link=|alt=]]<span class="wcw-card-h">לתקן ולשפר</span></div>
 <div class="wcw-card-body">
-מצאתם טעות, ניסוח עמום או מקור חסר? לחצו על "עריכה" בראש הערך ותקנו. אם אינכם בטוחים, כתבו הערה בדף השיחה של הערך, או סמנו את הטענה בתבנית <code><nowiki>{{דרוש מקור}}</nowiki></code>.
+מצאתם טעות, ניסוח עמום או מקור חסר? לחצו על "עריכה" בראש הערך ותקנו. אם אינכם בטוחים, כתבו הערה בדף השיחה של הערך, או סמנו את הטענה בתבנית "דרוש מקור".
 </div>
 <div class="wcw-card-more">[[#עריכה|איך עורכים? ←]]</div>
 </div>

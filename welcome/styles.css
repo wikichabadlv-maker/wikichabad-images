@@ -13,6 +13,7 @@
 .wcw-search .mw-inputbox-centered, .wcw-create .mw-inputbox-centered { margin: 0; text-align: start; }
 .wcw-search form, .wcw-create form { margin: 0; }
 .wcw-search .mw-inputbox-element { font-size: 16px; }
+.wcw-search input[name="fulltext"] { display: none; }
 .wcw-quick { font-size: 14px; color: #54595d; }
 .wcw-quick a { font-weight: 600; }
 .wcw-hero-logo { text-align: center; padding: 6px 0 0; }
