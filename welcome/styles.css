@@ -25,15 +25,80 @@
 .wcw-h { font-size: 26px; font-weight: 700; line-height: 1.25; margin: 0 0 14px; padding-bottom: 6px; border-bottom: 1px solid #c8ccd1; color: #202122; }
 .wcw-h-sub { font-family: inherit; font-size: 14px; font-weight: 400; color: #54595d; margin-inline-start: 10px; }
 
-/* מהי ויקיחב״ד + תיבת מבט */
-.wcw-about { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 32px; align-items: start; }
+
+/* רצועת תמונות */
+.wcw-strip { margin: 14px 0 6px; }
+.wcw-strip ul.gallery { margin: 0; text-align: center; }
+.wcw-strip .gallerytext { font-size: 13px; }
+
+/* תיבות בסגנון העמוד הראשי של ויקיפדיה */
+.wcw-box { margin-top: 22px; border: 1px solid #cedff2; background-color: #f5faff; }
+.wcw-box-h { font-family: "Frank Ruhl Libre", "David Libre", David, "Times New Roman", serif; font-size: 22px; font-weight: 700; padding: 5px 14px 4px; background-color: #cedff2; border-bottom: 1px solid #a7c1e0; color: #202122; }
+.wcw-box-b { padding: 14px 16px 10px; }
+.wcw-green { border-color: #cef2e0; background-color: #f5fffa; }
+.wcw-green > .wcw-box-h { background-color: #cef2e0; border-bottom-color: #9fd6b9; }
+.wcw-sand { border-color: #f2e0ce; background-color: #fffaf5; }
+.wcw-sand > .wcw-box-h { background-color: #f2e0ce; border-bottom-color: #dcc0a2; }
+.wcw-lilac { border-color: #ddcef2; background-color: #faf5ff; }
+.wcw-lilac > .wcw-box-h { background-color: #ddcef2; border-bottom-color: #c0a8e0; }
+
+/* מסגרת תרשים בסגנון "thumb" */
+.wcw-fig { border: 1px solid #c8ccd1; background-color: #f8f9fa; padding: 4px; }
+.wcw-fig-in { border: 1px solid #c8ccd1; background-color: #ffffff; padding: 12px 14px; }
+.wcw-fig-cap { font-size: 13px; line-height: 1.5; padding: 5px 4px 2px; color: #202122; }
+
+/* מהי + תרשים עמודות */
+.wcw-about { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 26px; align-items: start; }
 .wcw-about-text p { font-size: 16px; }
-.wcw-glance { border: 1px solid #c8ccd1; background: #f8f9fa; font-size: 14px; }
-.wcw-glance-h { background: #1a3ec2; color: #fff; font-weight: 700; text-align: center; padding: 5px 8px; }
-.wcw-glance-row { display: flex; justify-content: space-between; gap: 10px; padding: 5px 12px; border-top: 1px solid #c8ccd1; }
-.wcw-glance-row:first-of-type { border-top: 0; }
-.wcw-glance-num { font-weight: 700; font-variant-numeric: tabular-nums; }
-.wcw-glance-foot { padding: 6px 12px; border-top: 1px solid #c8ccd1; font-size: 12.5px; color: #54595d; text-align: center; }
+.wcw-facts { display: flex; gap: 0; margin-top: 12px; border-top: 1px solid #cedff2; }
+.wcw-fact { flex: 1 1 0; padding: 10px 6px 0; text-align: center; border-inline-start: 1px solid #cedff2; }
+.wcw-fact:first-child { border-inline-start: 0; }
+.wcw-fact-n { display: block; font-family: "Frank Ruhl Libre", "David Libre", David, serif; font-size: 30px; font-weight: 700; line-height: 1.1; color: #1a3ec2; font-variant-numeric: tabular-nums; }
+.wcw-fact-l { display: block; font-size: 13px; color: #54595d; }
+.wcw-chart-t { font-weight: 700; font-size: 14px; margin-bottom: 8px; text-align: center; }
+.wcw-bar { display: grid; grid-template-columns: 64px minmax(0, 1fr); align-items: center; gap: 8px; margin: 5px 0; font-size: 13px; }
+.wcw-bar-l { text-align: end; white-space: nowrap; }
+.wcw-bar-v { display: flex; align-items: center; gap: 6px; border-inline-start: 1px solid #72777d; min-height: 18px; }
+.wcw-bar-f { display: block; height: 14px; max-width: 82%; background-color: #1a3ec2; }
+.wcw-f2 { background-color: #3a7d5c; }
+.wcw-f3 { background-color: #b0702e; }
+.wcw-f4 { background-color: #7a5aa8; }
+.wcw-bar-n { font-variant-numeric: tabular-nums; color: #54595d; }
+
+/* תרשים מבנה הערך */
+.wcw-anat { display: grid; grid-template-columns: 380px minmax(0, 1fr); gap: 26px; align-items: start; }
+.wcw-mock { font-size: 12px; line-height: 1.5; position: relative; }
+.wcw-mock-title { font-family: "Frank Ruhl Libre", "David Libre", David, serif; font-size: 22px; font-weight: 700; border-bottom: 1px solid #a2a9b1; padding-bottom: 2px; }
+.wcw-mock-sub { font-size: 11.5px; color: #54595d; margin: 2px 0 8px; }
+.wcw-mock-box { float: left; width: 112px; margin: 0 10px 6px 0; border: 1px solid #a2a9b1; background-color: #f8f9fa; padding: 0 0 6px; text-align: center; font-size: 11px; position: relative; }
+.wcw-mock-box-h { background-color: #1a3ec2; color: #ffffff; font-weight: 700; padding: 2px 4px; margin-bottom: 4px; }
+.wcw-mock-box img { border: 1px solid #c8ccd1; }
+.wcw-mock-row { height: 5px; background-color: #d5d9de; margin: 6px 8px 0; }
+.wcw-mock-lead { margin-bottom: 4px; }
+.wcw-mock-h { font-family: "Frank Ruhl Libre", "David Libre", David, serif; font-weight: 700; font-size: 14.5px; border-bottom: 1px solid #c8ccd1; margin: 9px 0 4px; }
+.wcw-ln { display: block; height: 6px; background-color: #dfe3e8; margin: 5px 0; }
+.wcw-ln-in { display: inline-block; vertical-align: middle; margin: 0; }
+.wcw-l100 { width: 100%; } .wcw-l95 { width: 95%; } .wcw-l90 { width: 90%; } .wcw-l80 { width: 80%; } .wcw-l70 { width: 70%; } .wcw-l60 { width: 60%; } .wcw-l50 { width: 50%; }
+.wcw-mock-ref { font-size: 11px; color: #54595d; }
+.wcw-mock-cats { clear: both; margin-top: 10px; border: 1px solid #c8ccd1; background-color: #f8f9fa; padding: 3px 6px; font-size: 11px; }
+.wcw-tag { display: inline-block; min-width: 18px; height: 18px; line-height: 18px; margin-inline-end: 6px; text-align: center; font-size: 11.5px; font-weight: 700; font-family: Arial, sans-serif; color: #ffffff; background-color: #b0702e; vertical-align: 2px; }
+.wcw-mock-box .wcw-tag { position: absolute; top: -9px; right: -9px; margin: 0; }
+.wcw-anat-legend { font-size: 14.5px; }
+.wcw-leg { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 6px; margin-bottom: 9px; }
+.wcw-leg .wcw-tag { margin-top: 3px; }
+
+/* תרשים זרימה */
+.wcw-flow { display: flex; align-items: stretch; }
+.wcw-node { flex: 1 1 0; border: 1px solid #a2a9b1; background-color: #f8f9fa; padding: 8px 10px; text-align: center; }
+.wcw-node-end { border-color: #1a3ec2; background-color: #eaf3ff; }
+.wcw-node-n { font-family: "Frank Ruhl Libre", "David Libre", David, serif; font-size: 24px; font-weight: 700; line-height: 1; color: #1a3ec2; }
+.wcw-node-h { font-weight: 700; font-size: 14.5px; margin: 4px 0 2px; }
+.wcw-node-t { font-size: 12.5px; line-height: 1.45; color: #54595d; }
+.wcw-arr { flex: 0 0 22px; position: relative; }
+.wcw-arr::before { content: ""; position: absolute; top: 50%; left: 4px; right: 4px; border-top: 2px solid #72777d; }
+.wcw-arr::after { content: ""; position: absolute; top: 50%; left: 2px; margin-top: -5px; border-top: 6px solid transparent; border-bottom: 6px solid transparent; border-right: 8px solid #72777d; }
+.wcw-loop { margin: 12px 30px 0; border: 2px solid #72777d; border-top: 0; height: 16px; position: relative; text-align: center; }
+.wcw-loop span { position: relative; top: 8px; background-color: #ffffff; padding: 0 10px; font-size: 13px; color: #54595d; }
 
 /* שלוש דרכים להתחיל */
 .wcw-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
@@ -64,11 +129,26 @@
 .wcw-pillar-t { font-size: 14px; line-height: 1.6; }
 
 /* עיון לפי נושאים */
-.wcw-topics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid #c8ccd1; border-inline-start: 1px solid #c8ccd1; }
-.wcw-topic { border-bottom: 1px solid #c8ccd1; border-inline-end: 1px solid #c8ccd1; padding: 12px 16px; }
+.wcw-topics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.wcw-topic { border: 1px solid #c8ccd1; background-color: #ffffff; overflow: hidden; }
+.wcw-topic > span, .wcw-topic > a, .wcw-topic > figure, .wcw-topic .mw-file-description { display: block; }
+.wcw-topic img { display: block; width: 100%; height: 130px; object-fit: cover; object-position: center 25%; border-bottom: 1px solid #c8ccd1; }
+.wcw-topic-in { padding: 8px 12px 10px; }
 .wcw-topic-h { font-weight: 700; font-size: 16px; }
 .wcw-topic-c { font-size: 12.5px; color: #54595d; font-variant-numeric: tabular-nums; }
-.wcw-topic-t { font-size: 14px; line-height: 1.5; margin-top: 3px; }
+.wcw-topic-t { font-size: 13.5px; line-height: 1.5; margin-top: 3px; }
+.wcw-leaf { height: 130px; box-sizing: border-box; border-bottom: 1px solid #c8ccd1; background-color: #f8f9fa; text-align: center; padding-top: 12px; }
+.wcw-leaf-top { display: inline-block; min-width: 92px; background-color: #8b1e1e; color: #ffffff; font-size: 12.5px; font-weight: 700; padding: 1px 8px; }
+.wcw-leaf-d { font-family: "Frank Ruhl Libre", "David Libre", David, serif; font-size: 50px; font-weight: 700; line-height: 1.1; color: #202122; }
+.wcw-leaf-m { font-size: 13px; color: #54595d; }
+.wcw-leaf-y .wcw-leaf-top { background-color: #3a7d5c; }
+.wcw-leaf-y .wcw-leaf-d { font-size: 42px; margin-top: 4px; }
+.wcw-tree { height: 130px; box-sizing: border-box; border-bottom: 1px solid #c8ccd1; background-color: #f8f9fa; padding-top: 22px; }
+.wcw-tree-a { width: 56px; height: 24px; margin: 0 auto; border: 2px solid #7a5aa8; background-color: #ffffff; }
+.wcw-tree-v { width: 0; height: 14px; margin: 0 auto; border-inline-start: 2px solid #72777d; }
+.wcw-tree-h { width: 140px; height: 12px; margin: 0 auto; border: 2px solid #72777d; border-bottom: 0; }
+.wcw-tree-row { display: flex; justify-content: space-between; width: 194px; margin: 0 auto; }
+.wcw-tree-b { width: 50px; height: 22px; border: 2px solid #a2a9b1; background-color: #ffffff; }
 
 /* שורת סיום */
 .wcw-foot { margin-top: 28px; padding: 12px 4px; border-top: 1px solid #c8ccd1; border-bottom: 4px solid #1a3ec2; font-size: 14.5px; text-align: center; color: #54595d; }
@@ -76,6 +156,12 @@
 
 /* מסכים צרים */
 @media screen and (max-width: 900px) {
+	.wcw-about, .wcw-anat { grid-template-columns: minmax(0, 1fr); }
+	.wcw-flow { flex-direction: column; }
+	.wcw-arr { flex: 0 0 18px; }
+	.wcw-arr::before { top: 2px; bottom: 2px; left: 50%; right: auto; border-top: 0; border-left: 2px solid #72777d; }
+	.wcw-arr::after { top: auto; bottom: 0; left: 50%; margin: 0 0 0 -6px; border-right: 6px solid transparent; border-left: 6px solid transparent; border-top: 8px solid #72777d; border-bottom: 0; }
+	.wcw-loop { display: none; }
 	.wcw-pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	.wcw-steps { grid-template-columns: minmax(0, 1fr); }
 	.wcw-step { border-inline-start: 0; border-top: 1px solid #c8ccd1; display: grid; grid-template-columns: 42px minmax(0, 1fr); column-gap: 8px; }
@@ -91,7 +177,6 @@
 	.wcw-hero-logo img { width: 190px; }
 	.wcw-title { font-size: 34px; }
 	.wcw-lead { font-size: 16.5px; }
-	.wcw-about { grid-template-columns: minmax(0, 1fr); }
 	.wcw-cards { grid-template-columns: minmax(0, 1fr); }
 	.wcw-pillars { grid-template-columns: minmax(0, 1fr); gap: 14px; }
 	.wcw-pillar { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 8px; }
@@ -101,33 +186,49 @@
 }
 
 /* מצב כהה */
-html.skin-theme-clientpref-night .wcw, html.skin-theme-clientpref-night .wcw-title, html.skin-theme-clientpref-night .wcw-lead, html.skin-theme-clientpref-night .wcw-h, html.skin-theme-clientpref-night .wcw-note b { color: #eaecf0; }
-html.skin-theme-clientpref-night .wcw-kicker, html.skin-theme-clientpref-night .wcw-quick, html.skin-theme-clientpref-night .wcw-step-t, html.skin-theme-clientpref-night .wcw-note, html.skin-theme-clientpref-night .wcw-topic-c, html.skin-theme-clientpref-night .wcw-glance-foot, html.skin-theme-clientpref-night .wcw-foot, html.skin-theme-clientpref-night .wcw-h-sub { color: #a2a9b1; }
-html.skin-theme-clientpref-night .wcw-card, html.skin-theme-clientpref-night .wcw-hero-logo img { background-color: transparent; }
-html.skin-theme-clientpref-night .wcw-glance, html.skin-theme-clientpref-night .wcw-steps { background-color: #1f2124; }
-html.skin-theme-clientpref-night .wcw-hero, html.skin-theme-clientpref-night .wcw-card, html.skin-theme-clientpref-night .wcw-foot { border-top-color: #5f82ff; }
-html.skin-theme-clientpref-night .wcw-foot { border-bottom-color: #5f82ff; }
-html.skin-theme-clientpref-night .wcw-glance-h { background-color: #5f82ff; color: #101418; }
-html.skin-theme-clientpref-night .wcw-step-n, html.skin-theme-clientpref-night .wcw-pillar-n { color: #7f9bff; }
+html.skin-theme-clientpref-night .wcw, html.skin-theme-clientpref-night .wcw-title, html.skin-theme-clientpref-night .wcw-lead, html.skin-theme-clientpref-night .wcw-h, html.skin-theme-clientpref-night .wcw-box-h, html.skin-theme-clientpref-night .wcw-note b, html.skin-theme-clientpref-night .wcw-fig-cap, html.skin-theme-clientpref-night .wcw-leaf-d { color: #eaecf0; }
+html.skin-theme-clientpref-night .wcw-kicker, html.skin-theme-clientpref-night .wcw-quick, html.skin-theme-clientpref-night .wcw-note, html.skin-theme-clientpref-night .wcw-topic-c, html.skin-theme-clientpref-night .wcw-foot, html.skin-theme-clientpref-night .wcw-fact-l, html.skin-theme-clientpref-night .wcw-bar-n, html.skin-theme-clientpref-night .wcw-mock-sub, html.skin-theme-clientpref-night .wcw-mock-ref, html.skin-theme-clientpref-night .wcw-node-t, html.skin-theme-clientpref-night .wcw-leaf-m, html.skin-theme-clientpref-night .wcw-loop span { color: #a2a9b1; }
+html.skin-theme-clientpref-night .wcw-box { background-color: #16191d; border-color: #3a3f45; }
+html.skin-theme-clientpref-night .wcw-box-h { background-color: #1f2a3d; border-bottom-color: #3a3f45; }
+html.skin-theme-clientpref-night .wcw-green > .wcw-box-h { background-color: #1c3328; }
+html.skin-theme-clientpref-night .wcw-sand > .wcw-box-h { background-color: #3a2c1d; }
+html.skin-theme-clientpref-night .wcw-lilac > .wcw-box-h { background-color: #2c2540; }
+html.skin-theme-clientpref-night .wcw-fig { background-color: #1f2124; border-color: #54595d; }
+html.skin-theme-clientpref-night .wcw-fig-in, html.skin-theme-clientpref-night .wcw-card, html.skin-theme-clientpref-night .wcw-topic, html.skin-theme-clientpref-night .wcw-loop span { background-color: #101418; }
+html.skin-theme-clientpref-night .wcw-fig-in, html.skin-theme-clientpref-night .wcw-card, html.skin-theme-clientpref-night .wcw-topic, html.skin-theme-clientpref-night .wcw-topic img, html.skin-theme-clientpref-night .wcw-leaf, html.skin-theme-clientpref-night .wcw-tree, html.skin-theme-clientpref-night .wcw-h, html.skin-theme-clientpref-night .wcw-mock-title, html.skin-theme-clientpref-night .wcw-mock-h, html.skin-theme-clientpref-night .wcw-node { border-color: #54595d; }
+html.skin-theme-clientpref-night .wcw-node, html.skin-theme-clientpref-night .wcw-leaf, html.skin-theme-clientpref-night .wcw-tree, html.skin-theme-clientpref-night .wcw-mock-box, html.skin-theme-clientpref-night .wcw-mock-cats { background-color: #1f2124; }
+html.skin-theme-clientpref-night .wcw-node-end { background-color: #1f2a3d; border-color: #5f82ff; }
+html.skin-theme-clientpref-night .wcw-hero { border-top-color: #5f82ff; border-bottom-color: #54595d; }
+html.skin-theme-clientpref-night .wcw-card { border-top-color: #5f82ff; }
+html.skin-theme-clientpref-night .wcw-foot { border-top-color: #54595d; border-bottom-color: #5f82ff; }
+html.skin-theme-clientpref-night .wcw-fact-n, html.skin-theme-clientpref-night .wcw-node-n, html.skin-theme-clientpref-night .wcw-pillar-n { color: #7f9bff; }
+html.skin-theme-clientpref-night .wcw-bar-f, html.skin-theme-clientpref-night .wcw-mock-box-h { background-color: #5f82ff; }
 html.skin-theme-clientpref-night .wcw-pillar { border-top-color: #a2a9b1; }
-html.skin-theme-clientpref-night .wcw-h, html.skin-theme-clientpref-night .wcw-glance, html.skin-theme-clientpref-night .wcw-glance-row, html.skin-theme-clientpref-night .wcw-steps, html.skin-theme-clientpref-night .wcw-step, html.skin-theme-clientpref-night .wcw-topics, html.skin-theme-clientpref-night .wcw-topic { border-color: #54595d; }
-html.skin-theme-clientpref-night .wcw-hero { border-bottom-color: #54595d; }
-html.skin-theme-clientpref-night .wcw-card { border-left-color: #54595d; border-right-color: #54595d; border-bottom-color: #54595d; }
+html.skin-theme-clientpref-night .wcw-ln, html.skin-theme-clientpref-night .wcw-mock-row { background-color: #3a3f45; }
+html.skin-theme-clientpref-night .wcw-tree-a, html.skin-theme-clientpref-night .wcw-tree-b { background-color: #101418; }
 html.skin-theme-clientpref-night .wcw-logo-day { display: none; }
 html.skin-theme-clientpref-night .wcw-logo-night { display: inline; }
 @media screen and (prefers-color-scheme: dark) {
-	html.skin-theme-clientpref-os .wcw, html.skin-theme-clientpref-os .wcw-title, html.skin-theme-clientpref-os .wcw-lead, html.skin-theme-clientpref-os .wcw-h, html.skin-theme-clientpref-os .wcw-note b { color: #eaecf0; }
-	html.skin-theme-clientpref-os .wcw-kicker, html.skin-theme-clientpref-os .wcw-quick, html.skin-theme-clientpref-os .wcw-step-t, html.skin-theme-clientpref-os .wcw-note, html.skin-theme-clientpref-os .wcw-topic-c, html.skin-theme-clientpref-os .wcw-glance-foot, html.skin-theme-clientpref-os .wcw-foot, html.skin-theme-clientpref-os .wcw-h-sub { color: #a2a9b1; }
-	html.skin-theme-clientpref-os .wcw-card, html.skin-theme-clientpref-os .wcw-hero-logo img { background-color: transparent; }
-	html.skin-theme-clientpref-os .wcw-glance, html.skin-theme-clientpref-os .wcw-steps { background-color: #1f2124; }
-	html.skin-theme-clientpref-os .wcw-hero, html.skin-theme-clientpref-os .wcw-card, html.skin-theme-clientpref-os .wcw-foot { border-top-color: #5f82ff; }
-	html.skin-theme-clientpref-os .wcw-foot { border-bottom-color: #5f82ff; }
-	html.skin-theme-clientpref-os .wcw-glance-h { background-color: #5f82ff; color: #101418; }
-	html.skin-theme-clientpref-os .wcw-step-n, html.skin-theme-clientpref-os .wcw-pillar-n { color: #7f9bff; }
+	html.skin-theme-clientpref-os .wcw, html.skin-theme-clientpref-os .wcw-title, html.skin-theme-clientpref-os .wcw-lead, html.skin-theme-clientpref-os .wcw-h, html.skin-theme-clientpref-os .wcw-box-h, html.skin-theme-clientpref-os .wcw-note b, html.skin-theme-clientpref-os .wcw-fig-cap, html.skin-theme-clientpref-os .wcw-leaf-d { color: #eaecf0; }
+	html.skin-theme-clientpref-os .wcw-kicker, html.skin-theme-clientpref-os .wcw-quick, html.skin-theme-clientpref-os .wcw-note, html.skin-theme-clientpref-os .wcw-topic-c, html.skin-theme-clientpref-os .wcw-foot, html.skin-theme-clientpref-os .wcw-fact-l, html.skin-theme-clientpref-os .wcw-bar-n, html.skin-theme-clientpref-os .wcw-mock-sub, html.skin-theme-clientpref-os .wcw-mock-ref, html.skin-theme-clientpref-os .wcw-node-t, html.skin-theme-clientpref-os .wcw-leaf-m, html.skin-theme-clientpref-os .wcw-loop span { color: #a2a9b1; }
+	html.skin-theme-clientpref-os .wcw-box { background-color: #16191d; border-color: #3a3f45; }
+	html.skin-theme-clientpref-os .wcw-box-h { background-color: #1f2a3d; border-bottom-color: #3a3f45; }
+	html.skin-theme-clientpref-os .wcw-green > .wcw-box-h { background-color: #1c3328; }
+	html.skin-theme-clientpref-os .wcw-sand > .wcw-box-h { background-color: #3a2c1d; }
+	html.skin-theme-clientpref-os .wcw-lilac > .wcw-box-h { background-color: #2c2540; }
+	html.skin-theme-clientpref-os .wcw-fig { background-color: #1f2124; border-color: #54595d; }
+	html.skin-theme-clientpref-os .wcw-fig-in, html.skin-theme-clientpref-os .wcw-card, html.skin-theme-clientpref-os .wcw-topic, html.skin-theme-clientpref-os .wcw-loop span { background-color: #101418; }
+	html.skin-theme-clientpref-os .wcw-fig-in, html.skin-theme-clientpref-os .wcw-card, html.skin-theme-clientpref-os .wcw-topic, html.skin-theme-clientpref-os .wcw-topic img, html.skin-theme-clientpref-os .wcw-leaf, html.skin-theme-clientpref-os .wcw-tree, html.skin-theme-clientpref-os .wcw-h, html.skin-theme-clientpref-os .wcw-mock-title, html.skin-theme-clientpref-os .wcw-mock-h, html.skin-theme-clientpref-os .wcw-node { border-color: #54595d; }
+	html.skin-theme-clientpref-os .wcw-node, html.skin-theme-clientpref-os .wcw-leaf, html.skin-theme-clientpref-os .wcw-tree, html.skin-theme-clientpref-os .wcw-mock-box, html.skin-theme-clientpref-os .wcw-mock-cats { background-color: #1f2124; }
+	html.skin-theme-clientpref-os .wcw-node-end { background-color: #1f2a3d; border-color: #5f82ff; }
+	html.skin-theme-clientpref-os .wcw-hero { border-top-color: #5f82ff; border-bottom-color: #54595d; }
+	html.skin-theme-clientpref-os .wcw-card { border-top-color: #5f82ff; }
+	html.skin-theme-clientpref-os .wcw-foot { border-top-color: #54595d; border-bottom-color: #5f82ff; }
+	html.skin-theme-clientpref-os .wcw-fact-n, html.skin-theme-clientpref-os .wcw-node-n, html.skin-theme-clientpref-os .wcw-pillar-n { color: #7f9bff; }
+	html.skin-theme-clientpref-os .wcw-bar-f, html.skin-theme-clientpref-os .wcw-mock-box-h { background-color: #5f82ff; }
 	html.skin-theme-clientpref-os .wcw-pillar { border-top-color: #a2a9b1; }
-	html.skin-theme-clientpref-os .wcw-h, html.skin-theme-clientpref-os .wcw-glance, html.skin-theme-clientpref-os .wcw-glance-row, html.skin-theme-clientpref-os .wcw-steps, html.skin-theme-clientpref-os .wcw-step, html.skin-theme-clientpref-os .wcw-topics, html.skin-theme-clientpref-os .wcw-topic { border-color: #54595d; }
-	html.skin-theme-clientpref-os .wcw-hero { border-bottom-color: #54595d; }
-	html.skin-theme-clientpref-os .wcw-card { border-left-color: #54595d; border-right-color: #54595d; border-bottom-color: #54595d; }
+	html.skin-theme-clientpref-os .wcw-ln, html.skin-theme-clientpref-os .wcw-mock-row { background-color: #3a3f45; }
+	html.skin-theme-clientpref-os .wcw-tree-a, html.skin-theme-clientpref-os .wcw-tree-b { background-color: #101418; }
 	html.skin-theme-clientpref-os .wcw-logo-day { display: none; }
 	html.skin-theme-clientpref-os .wcw-logo-night { display: inline; }
 }
