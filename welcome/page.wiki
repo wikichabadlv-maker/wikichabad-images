@@ -1,0 +1,120 @@
+<templatestyles src="ברוכים הבאים/styles.css" />__NOTOC__ __NOEDITSECTION__
+<div class="wcw">
+<div class="wcw-hero">
+<div class="wcw-hero-text">
+<div class="wcw-kicker">דף פתיחה לקוראים ולכותבים חדשים</div>
+<div class="wcw-title">ברוכים הבאים לוויקיחב״ד</div>
+<div class="wcw-lead">ויקיחב״ד היא אנציקלופדיה חב״דית מבוססת מקורות, הנכתבת ומתעדכנת בשיתוף. בדף זה תמצאו את מה שצריך כדי לקרוא ולחפש, לתקן ולהשלים, ולכתוב ערכים חדשים.</div>
+<div class="wcw-search"><inputbox>
+type=search
+placeholder=חיפוש ערך בוויקיחב״ד
+width=36
+searchbuttonlabel=חיפוש
+break=no
+</inputbox></div>
+<div class="wcw-quick">[[עמוד ראשי]] · [[Special:Random|ערך אקראי]] · [[Special:AllPages|כל הערכים]] · [[Special:RecentChanges|שינויים אחרונים]]</div>
+</div>
+<div class="wcw-hero-logo">[[קובץ:ויקיחב״ד - סמליל.png|290px|link=עמוד ראשי|alt=ויקיחב״ד, האנציקלופדיה החב״דית]]</div>
+</div>
+
+<div class="wcw-sec" id="מהי">
+<div class="wcw-h">מהי ויקיחב״ד?</div>
+<div class="wcw-about">
+<div class="wcw-about-text">
+ויקיחב״ד היא אנציקלופדיה מקוונת המוקדשת לחסידות חב״ד: לנשיאיה ולתורתם, לחסידים ולאישים, לספרים ולחיבורים, למושגים, למוסדות ולארגונים, לאירועים ולימי השנה. הערכים נכתבים על פי מקורות כתובים ומתועדים, וכל עובדה מלווה בהערת שוליים המפנה אל מקורה, כדי שכל קורא יוכל לבדוק אותה בעצמו.
+
+האנציקלופדיה פתוחה לכל. כל קורא רשאי לתקן טעות, להשלים פרט חסר או להוסיף מקור, וכל שינוי נשמר ב'''היסטוריית הגרסאות''' של הדף: אפשר תמיד לראות מה שונה, מתי ובידי מי, ולשחזר גרסה קודמת בעת הצורך. כך הערכים הולכים ומשתפרים, עריכה אחר עריכה.
+
+ויקיחב״ד שואפת לעמוד ברף של אנציקלופדיה כללית: ניסוח ענייני ומדויק, מבנה ערכים אחיד, תמונות מתועדות ורשימות "לקריאה נוספת" ו"קישורים חיצוניים" בסוף הערכים.
+</div>
+<div class="wcw-glance">
+<div class="wcw-glance-h">ויקיחב״ד במבט אחד</div>
+<div class="wcw-glance-row"><span>ערכים</span><span class="wcw-glance-num">{{NUMBEROFARTICLES}}</span></div>
+<div class="wcw-glance-row"><span>אישים</span><span class="wcw-glance-num">{{PAGESINCATEGORY:אישים}}</span></div>
+<div class="wcw-glance-row"><span>ימים ושנים בלוח העברי</span><span class="wcw-glance-num">{{formatnum:{{#expr:{{PAGESINCATEGORY:ימי השנה העברית|R}}+{{PAGESINCATEGORY:שנים בלוח העברי|R}}}}}}</span></div>
+<div class="wcw-glance-row"><span>ספרים וחיבורים</span><span class="wcw-glance-num">{{PAGESINCATEGORY:ספרים וחיבורים}}</span></div>
+<div class="wcw-glance-row"><span>מוסדות וארגונים</span><span class="wcw-glance-num">{{PAGESINCATEGORY:מוסדות וארגונים}}</span></div>
+<div class="wcw-glance-row"><span>קבצים ותמונות</span><span class="wcw-glance-num">{{NUMBEROFFILES}}</span></div>
+<div class="wcw-glance-row"><span>עריכות</span><span class="wcw-glance-num">{{NUMBEROFEDITS}}</span></div>
+<div class="wcw-glance-foot">המספרים מתעדכנים מעצמם</div>
+</div>
+</div>
+</div>
+
+<div class="wcw-sec" id="להתחיל">
+<div class="wcw-h">שלוש דרכים להתחיל</div>
+<div class="wcw-cards">
+<div class="wcw-card">
+<div class="wcw-card-top">[[קובץ:ויקיחב״ד - סמל קריאה.png|26px|link=|alt=]]<span class="wcw-card-h">לקרוא ולעיין</span></div>
+<div class="wcw-card-body">
+התחילו ב[[עמוד ראשי|עמוד הראשי]], חפשו נושא בתיבת החיפוש, או עיינו בערכים [[#עיון|לפי נושאים]]. בסוף הערכים תמצאו הערות שוליים למקורות ורשימות לקריאה נוספת.
+</div>
+<div class="wcw-card-more">[[Special:Random|לערך אקראי ←]]</div>
+</div>
+<div class="wcw-card">
+<div class="wcw-card-top">[[קובץ:ויקיחב״ד - סמל עריכה.png|26px|link=|alt=]]<span class="wcw-card-h">לתקן ולשפר</span></div>
+<div class="wcw-card-body">
+מצאתם טעות, ניסוח עמום או מקור חסר? לחצו על "עריכה" בראש הערך ותקנו. אם אינכם בטוחים, כתבו הערה בדף השיחה של הערך, או סמנו את הטענה בתבנית <code><nowiki>{{דרוש מקור}}</nowiki></code>.
+</div>
+<div class="wcw-card-more">[[#עריכה|איך עורכים? ←]]</div>
+</div>
+<div class="wcw-card">
+<div class="wcw-card-top">[[קובץ:ויקיחב״ד - סמל ערך חדש.png|26px|link=|alt=]]<span class="wcw-card-h">לכתוב ערך חדש</span></div>
+<div class="wcw-card-body">
+חסר ערך? לפני הכתיבה עיינו ב[[#עקרונות|עקרונות היסוד]] והיעזרו בערך קיים מאותו סוג כדוגמה. הקלידו את שם הערך ולחצו על "יצירה":
+</div>
+<div class="wcw-create"><inputbox>
+type=create
+placeholder=שם הערך החדש
+width=24
+buttonlabel=יצירה
+break=no
+</inputbox></div>
+</div>
+</div>
+</div>
+
+<div class="wcw-sec" id="עריכה">
+<div class="wcw-h">קל לערוך<span class="wcw-h-sub">חמישה צעדים</span></div>
+<div class="wcw-steps">
+<div class="wcw-step"><div class="wcw-step-n">1</div><div class="wcw-step-h">פתחו את הדף</div><div class="wcw-step-t">היכנסו לערך שברצונכם לתקן או להשלים.</div></div>
+<div class="wcw-step"><div class="wcw-step-n">2</div><div class="wcw-step-h">לחצו "עריכה"</div><div class="wcw-step-t">בראש הדף. "עריכה" פותחת את העורך החזותי, ו"עריכת קוד מקור" את קוד הוויקי.</div></div>
+<div class="wcw-step"><div class="wcw-step-n">3</div><div class="wcw-step-h">ערכו</div><div class="wcw-step-t">תקנו, השלימו, וצרפו לכל תוספת הערת שוליים עם מקורה.</div></div>
+<div class="wcw-step"><div class="wcw-step-n">4</div><div class="wcw-step-h">תצוגה מקדימה</div><div class="wcw-step-t">ודאו שהדף נראה כמצופה ושההערות במקומן.</div></div>
+<div class="wcw-step"><div class="wcw-step-n">5</div><div class="wcw-step-h">פרסמו</div><div class="wcw-step-t">כתבו תקציר עריכה קצר ולחצו "פרסום השינויים".</div></div>
+</div>
+<div class="wcw-note">רוצים להתנסות בלי לגעת בערכים? '''[[ויקיחב״ד:ארגז חול|ארגז החול]]''' פתוח לניסויים, ואפשר למחוק בו הכול ולהתחיל מחדש.</div>
+</div>
+
+<div class="wcw-sec" id="עקרונות">
+<div class="wcw-h">עקרונות היסוד</div>
+<div class="wcw-pillars">
+<div class="wcw-pillar"><div class="wcw-pillar-n">א</div><div class="wcw-pillar-h">אנציקלופדיה</div><div class="wcw-pillar-t">ערכים עובדתיים ומקיפים על אישים, ספרים, מושגים, מוסדות, אירועים ותאריכים. לא במה לדעות, לפרסום או לחידושים אישיים.</div></div>
+<div class="wcw-pillar"><div class="wcw-pillar-n">ב</div><div class="wcw-pillar-h">מבוססת מקורות</div><div class="wcw-pillar-t">כל עובדה נשענת על מקור פומבי שאפשר לבדוק, בהערת שוליים מדויקת. טענה ללא מקור מסומנת "דרוש מקור".</div></div>
+<div class="wcw-pillar"><div class="wcw-pillar-n">ג</div><div class="wcw-pillar-h">נאמנות ודיוק</div><div class="wcw-pillar-t">המקורות מובאים כלשונם וכמשמעם, בלי היפוך ובלי ייחוס שגוי. נשיאי חב״ד נזכרים בתואריהם המקובלים.</div></div>
+<div class="wcw-pillar"><div class="wcw-pillar-n">ד</div><div class="wcw-pillar-h">לשון אחידה וברורה</div><div class="wcw-pillar-t">עברית אנציקלופדית מהודקת וסגנון אחיד בין הערכים, בלי ראשי תיבות עלומים ובלי עגה פנימית.</div></div>
+<div class="wcw-pillar"><div class="wcw-pillar-n">ה</div><div class="wcw-pillar-h">עבודה משותפת</div><div class="wcw-pillar-t">כל ערך נכתב ומשתפר בידי רבים. מחלוקות מתבררות בדף השיחה, בנימוס ובענייניות.</div></div>
+</div>
+</div>
+
+<div class="wcw-sec" id="עיון">
+<div class="wcw-h">עיון לפי נושאים</div>
+<div class="wcw-topics">
+<div class="wcw-topic"><div class="wcw-topic-h">[[:קטגוריה:אישים|אישים]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:אישים}} ערכים</div><div class="wcw-topic-t">נשיאי חב״ד ובני ביתם, חסידים, רבנים, משפיעים ושלוחים.</div></div>
+<div class="wcw-topic"><div class="wcw-topic-h">[[:קטגוריה:ספרים וחיבורים|ספרים וחיבורים]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:ספרים וחיבורים}} ערכים</div><div class="wcw-topic-t">ספרי היסוד של תורת החסידות, מאמרים, קונטרסים וכתבי עת.</div></div>
+<div class="wcw-topic"><div class="wcw-topic-h">[[:קטגוריה:מושגים ומבצעים|מושגים ומבצעים]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:מושגים ומבצעים}} ערכים</div><div class="wcw-topic-t">מושגי יסוד בחסידות, מנהגים ומבצעי הרבי.</div></div>
+<div class="wcw-topic"><div class="wcw-topic-h">[[:קטגוריה:מוסדות וארגונים|מוסדות וארגונים]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:מוסדות וארגונים}} ערכים</div><div class="wcw-topic-t">ישיבות, מוסדות חינוך, הוצאות ספרים וארגוני חב״ד.</div></div>
+<div class="wcw-topic"><div class="wcw-topic-h">[[:קטגוריה:אירועים ופרשות|אירועים ופרשות]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:אירועים ופרשות}} ערכים</div><div class="wcw-topic-t">מאסרים וגאולות, משפטים, ביקורים ונקודות מפנה.</div></div>
+<div class="wcw-topic"><div class="wcw-topic-h">[[:קטגוריה:ימי השנה העברית|ימי השנה]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:ימי השנה העברית}} ערכים</div><div class="wcw-topic-t">מה אירע בכל יום בלוח העברי, ימי הולדת, הסתלקות וגאולה.</div></div>
+<div class="wcw-topic"><div class="wcw-topic-h">[[:קטגוריה:שנים בלוח העברי|שנים בלוח העברי]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:שנים בלוח העברי}} ערכים</div><div class="wcw-topic-t">אירועי כל שנה, בדגש על שנות נשיאות נשיאי חב״ד.</div></div>
+<div class="wcw-topic"><div class="wcw-topic-h">[[:קטגוריה:משפחות נשיאי חב"ד|משפחות הנשיאים]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:משפחות נשיאי חב"ד}} ערכים</div><div class="wcw-topic-t">בני משפחות נשיאי חב״ד וענפי השושלת.</div></div>
+</div>
+</div>
+
+<div class="wcw-sec" id="עזרה">
+<div class="wcw-h">שאלות ועזרה</div>
+יש לכם שאלה על ערך מסוים? כתבו אותה בדף השיחה של הערך, ועורכים אחרים ישיבו לכם שם. לשאלות כלליות, להצעות ולדיווח על תקלות אפשר לפנות אל [[שיחת משתמש:הנהלה|הנהלת ויקיחב״ד]]. כדי שתוכלו לקבל הודעות, לעקוב אחרי ערכים ולצבור היסטוריית עריכות משלכם, מומלץ [[Special:CreateAccount|להירשם לאתר]]. ההרשמה חינמית ואורכת דקה.
+</div>
+
+<div class="wcw-foot">[[עמוד ראשי]] · [[Special:Random|ערך אקראי]] · [[Special:AllPages|כל הערכים]] · [[Special:RecentChanges|שינויים אחרונים]] · [[Special:CreateAccount|הרשמה]]</div>
+</div>

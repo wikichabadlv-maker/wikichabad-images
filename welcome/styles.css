@@ -1,0 +1,107 @@
+/* ויקיחב״ד:ברוכים הבאים – עיצוב הדף. צבע הדגשה: הכחול של הסמליל */
+.wcw { --wcw-accent: #1a3ec2; --wcw-ink: var(--color-base, #202122); --wcw-muted: var(--color-subtle, #54595d); --wcw-line: var(--border-color-subtle, #c8ccd1); --wcw-soft: var(--background-color-neutral-subtle, #f8f9fa); --wcw-bg: var(--background-color-base, #ffffff);
+	color: var(--wcw-ink); font-size: 15.5px; line-height: 1.65; max-width: 1080px; margin: 0.4em auto 1.5em; }
+.wcw a.external { background-image: none; padding: 0; }
+.wcw p { margin: 0 0 0.75em; }
+.wcw-serif, .wcw-title, .wcw-h, .wcw-card-h, .wcw-pillar-n, .wcw-step-n { font-family: "Frank Ruhl Libre", "David Libre", "Taamey Frank CLM", David, "Times New Roman", serif; }
+
+/* פתיח */
+.wcw-hero { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 36px; align-items: center; border-top: 4px solid var(--wcw-accent); border-bottom: 1px solid var(--wcw-line); padding: 30px 4px 28px; }
+.wcw-kicker { font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: var(--wcw-muted); }
+.wcw-title { font-size: 46px; font-weight: 700; line-height: 1.12; margin: 6px 0 12px; color: var(--wcw-ink); }
+.wcw-lead { font-size: 18px; line-height: 1.6; color: var(--wcw-ink); max-width: 40em; }
+.wcw-search { margin: 18px 0 10px; }
+.wcw-search .mw-inputbox-centered, .wcw-create .mw-inputbox-centered { margin: 0; text-align: start; }
+.wcw-search form, .wcw-create form { margin: 0; }
+.wcw-search .mw-inputbox-element { font-size: 16px; }
+.wcw-quick { font-size: 14px; color: var(--wcw-muted); }
+.wcw-quick a { font-weight: 600; }
+.wcw-hero-logo { text-align: center; padding: 6px 0 0; }
+.wcw-hero-logo img { max-width: 100%; height: auto; }
+
+/* כותרות פרקים */
+.wcw-sec { padding: 26px 4px 6px; }
+.wcw-h { font-size: 26px; font-weight: 700; line-height: 1.25; margin: 0 0 14px; padding-bottom: 6px; border-bottom: 1px solid var(--wcw-line); color: var(--wcw-ink); }
+.wcw-h-sub { font-family: inherit; font-size: 14px; font-weight: 400; color: var(--wcw-muted); margin-inline-start: 10px; }
+
+/* מהי ויקיחב״ד + תיבת מבט */
+.wcw-about { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 32px; align-items: start; }
+.wcw-about-text p { font-size: 16px; }
+.wcw-glance { border: 1px solid var(--wcw-line); background: var(--wcw-soft); font-size: 14px; }
+.wcw-glance-h { background: var(--wcw-accent); color: #fff; font-weight: 700; text-align: center; padding: 5px 8px; }
+.wcw-glance-row { display: flex; justify-content: space-between; gap: 10px; padding: 5px 12px; border-top: 1px solid var(--wcw-line); }
+.wcw-glance-row:first-of-type { border-top: 0; }
+.wcw-glance-num { font-weight: 700; font-variant-numeric: tabular-nums; }
+.wcw-glance-foot { padding: 6px 12px; border-top: 1px solid var(--wcw-line); font-size: 12.5px; color: var(--wcw-muted); text-align: center; }
+
+/* שלוש דרכים להתחיל */
+.wcw-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.wcw-card { display: flex; flex-direction: column; border: 1px solid var(--wcw-line); border-top: 3px solid var(--wcw-accent); background: var(--wcw-bg); padding: 16px 18px 14px; }
+.wcw-card-top { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.wcw-card-top img { display: block; }
+.wcw-card-h { font-size: 21px; font-weight: 700; line-height: 1.2; }
+.wcw-card-body { flex: 1 1 auto; font-size: 15px; }
+.wcw-card-more { font-size: 14.5px; font-weight: 600; margin-top: 6px; }
+.wcw-create { margin-top: 4px; }
+.wcw-create .mw-inputbox-element { font-size: 14.5px; }
+
+/* מדריך עריכה */
+.wcw-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; border: 1px solid var(--wcw-line); background: var(--wcw-soft); }
+.wcw-step { padding: 14px 16px 12px; border-inline-start: 1px solid var(--wcw-line); }
+.wcw-step:first-child { border-inline-start: 0; }
+.wcw-step-n { font-size: 30px; font-weight: 700; line-height: 1; color: var(--wcw-accent); }
+.wcw-step-h { font-weight: 700; margin: 8px 0 3px; }
+.wcw-step-t { font-size: 14px; line-height: 1.55; color: var(--wcw-muted); }
+.wcw-note { font-size: 14.5px; margin-top: 10px; color: var(--wcw-muted); }
+.wcw-note b { color: var(--wcw-ink); }
+
+/* עקרונות היסוד */
+.wcw-pillars { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px; }
+.wcw-pillar { border-top: 1px solid var(--wcw-ink); padding-top: 10px; }
+.wcw-pillar-n { font-size: 34px; font-weight: 700; line-height: 1; color: var(--wcw-accent); }
+.wcw-pillar-h { font-weight: 700; font-size: 16px; margin: 8px 0 4px; }
+.wcw-pillar-t { font-size: 14px; line-height: 1.6; }
+
+/* עיון לפי נושאים */
+.wcw-topics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--wcw-line); border-inline-start: 1px solid var(--wcw-line); }
+.wcw-topic { border-bottom: 1px solid var(--wcw-line); border-inline-end: 1px solid var(--wcw-line); padding: 12px 16px; }
+.wcw-topic-h { font-weight: 700; font-size: 16px; }
+.wcw-topic-c { font-size: 12.5px; color: var(--wcw-muted); font-variant-numeric: tabular-nums; }
+.wcw-topic-t { font-size: 14px; line-height: 1.5; margin-top: 3px; }
+
+/* שורת סיום */
+.wcw-foot { margin-top: 28px; padding: 12px 4px; border-top: 1px solid var(--wcw-line); border-bottom: 4px solid var(--wcw-accent); font-size: 14.5px; text-align: center; color: var(--wcw-muted); }
+.wcw-foot a { font-weight: 600; }
+
+/* מסכים צרים */
+@media screen and (max-width: 900px) {
+	.wcw-pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.wcw-steps { grid-template-columns: minmax(0, 1fr); }
+	.wcw-step { border-inline-start: 0; border-top: 1px solid var(--wcw-line); display: grid; grid-template-columns: 42px minmax(0, 1fr); column-gap: 8px; }
+	.wcw-step:first-child { border-top: 0; }
+	.wcw-step-n { grid-row: span 2; font-size: 26px; }
+	.wcw-step-h { margin-top: 0; }
+	.wcw-topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media screen and (max-width: 720px) {
+	.wcw { font-size: 15px; }
+	.wcw-hero { grid-template-columns: minmax(0, 1fr); gap: 10px; padding-top: 20px; }
+	.wcw-hero-logo { order: -1; text-align: start; }
+	.wcw-hero-logo img { width: 190px; }
+	.wcw-title { font-size: 34px; }
+	.wcw-lead { font-size: 16.5px; }
+	.wcw-about { grid-template-columns: minmax(0, 1fr); }
+	.wcw-cards { grid-template-columns: minmax(0, 1fr); }
+	.wcw-pillars { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+	.wcw-pillar { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 8px; }
+	.wcw-pillar-n { grid-row: span 2; font-size: 28px; }
+	.wcw-pillar-h { margin-top: 0; }
+	.wcw-topics { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* מצב כהה */
+html.skin-theme-clientpref-night .wcw { --wcw-accent: #5f82ff; }
+@media screen and (prefers-color-scheme: dark) {
+	html.skin-theme-clientpref-os .wcw { --wcw-accent: #5f82ff; }
+}
+html.skin-theme-clientpref-night .wcw-glance-h { color: #101418; }
