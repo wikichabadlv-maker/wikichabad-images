@@ -1,0 +1,169 @@
+/* הדף הראשי של ויקיחב״ד – עיצוב. צבע הדגשה: הכחול של הסמליל */
+.wcm { color: #202122; font-size: 15px; line-height: 1.6; max-width: 1120px; margin: 0.4em auto 1.5em; }
+.wcm a.external { background-image: none; padding: 0; }
+.wcm p { margin: 0 0 0.6em; }
+.wcm-box-h, .wcm-feat-name, .wcm-tl-h { font-family: "Linux Libertine", "Georgia", "Times", "Source Serif Pro", serif; }
+
+/* כותרת הדף */
+.wcm-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 28px; align-items: end; border: 1px solid #c8ccd1; border-top: 4px solid #1a3ec2; background-color: #f8f9fa; padding: 16px 22px 14px; }
+.wcm-title { font-family: "Frank Ruhl Libre", "Linux Libertine", "Georgia", "Times", serif; font-size: 36px; font-weight: 700; line-height: 1.15; margin: 0 0 6px; color: #202122; }
+.wcm-sub { font-size: 16px; color: #202122; }
+.wcm-sub b { font-weight: 700; }
+.wcm-date { text-align: end; font-size: 14px; line-height: 1.5; color: #54595d; white-space: nowrap; }
+.wcm-date-h { font-family: "Linux Libertine", "Georgia", "Times", serif; font-size: 22px; font-weight: 700; color: #202122; }
+.wcm-search { grid-column: 1 / span 2; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-top: 8px; }
+.wcm-search .mw-inputbox-centered { margin: 0; text-align: start; }
+.wcm-search form { margin: 0; }
+.wcm-search input[name="fulltext"] { display: none; }
+.wcm-quick { font-size: 14px; color: #54595d; }
+.wcm-quick a { font-weight: 600; }
+
+/* רצועת נושאים */
+.wcm-cats { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border: 1px solid #c8ccd1; border-top: 0; background-color: #ffffff; }
+.wcm-cat { padding: 7px 6px 6px; text-align: center; border-inline-start: 1px solid #eaecf0; font-size: 14px; line-height: 1.3; }
+.wcm-cat:first-child { border-inline-start: 0; }
+.wcm-cat a { font-weight: 600; }
+.wcm-cat-n { display: block; font-size: 12px; color: #72777d; }
+
+/* פריסה בשני טורים */
+.wcm-cols { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); gap: 0 18px; align-items: start; }
+
+/* תיבות בסגנון העמוד הראשי של ויקיפדיה */
+.wcm-box { margin-top: 18px; border: 1px solid #cedff2; background-color: #f5faff; }
+.wcm-box-h { font-size: 20px; font-weight: 700; padding: 4px 12px 3px; background-color: #cedff2; border-bottom: 1px solid #a7c1e0; color: #202122; }
+.wcm-box-h .wcm-hi { margin-inline-end: 8px; vertical-align: -2px; opacity: 0.85; }
+.wcm-box-b { padding: 12px 14px 8px; display: flow-root; }
+.wcm-green { border-color: #cef2e0; background-color: #f5fffa; }
+.wcm-green > .wcm-box-h { background-color: #cef2e0; border-bottom-color: #9fd6b9; }
+.wcm-sand { border-color: #f2e0ce; background-color: #fffaf5; }
+.wcm-sand > .wcm-box-h { background-color: #f2e0ce; border-bottom-color: #dcc0a2; }
+.wcm-lilac { border-color: #ddcef2; background-color: #faf5ff; }
+.wcm-lilac > .wcm-box-h { background-color: #ddcef2; border-bottom-color: #c0a8e0; }
+.wcm-rose { border-color: #f2cedd; background-color: #fff5fa; }
+.wcm-rose > .wcm-box-h { background-color: #f2cedd; border-bottom-color: #dca8bf; }
+.wcm-more { text-align: end; font-size: 14px; font-weight: 600; margin-top: 6px; }
+
+/* ערך מומלץ */
+.wcm-feat-img { float: left; margin: 2px 14px 8px 0; border: 1px solid #c8ccd1; padding: 3px; background-color: #ffffff; max-width: 44%; height: auto; }
+.wcm-feat-name { font-size: 21px; font-weight: 700; line-height: 1.3; margin-bottom: 6px; }
+.wcm-feat-text { font-size: 15px; }
+
+/* הידעת */
+.wcm-facts { margin: 0; padding: 0; list-style: none; }
+.wcm-fact { position: relative; padding: 7px 18px 7px 0; border-bottom: 1px solid #e3eee8; }
+.wcm-fact:last-child { border-bottom: 0; }
+.wcm-fact::before { content: ""; position: absolute; right: 2px; top: 15px; width: 6px; height: 6px; background-color: #2a7a52; }
+
+/* בלוח העברי */
+.wcm-day { display: grid; grid-template-columns: 86px minmax(0, 1fr); gap: 14px; align-items: start; }
+.wcm-leaf { border: 1px solid #c8ccd1; background-color: #ffffff; text-align: center; line-height: 1.2; }
+.wcm-leaf-m { background-color: #a3542b; color: #ffffff; font-size: 13px; font-weight: 600; padding: 3px 0; }
+.wcm-leaf-d { font-family: "Linux Libertine", "Georgia", "Times", serif; font-size: 34px; font-weight: 700; padding: 6px 0 2px; color: #202122; }
+.wcm-leaf-g { font-size: 12px; color: #54595d; padding-bottom: 6px; }
+.wcm-day ul { margin: 0 1.2em 0 0; }
+.wcm-day li { margin-bottom: 5px; }
+
+/* תמונה נבחרת */
+.wcm-pic-img { text-align: center; line-height: 0; }
+.wcm-pic-img img { max-width: 100%; height: auto; border: 1px solid #c8ccd1; }
+.wcm-pic-cap { font-size: 14px; margin-top: 8px; }
+
+/* ציר זמן: שבעת הנשיאים */
+.wcm-tl { border: 1px solid #c8ccd1; background-color: #f8f9fa; padding: 4px; }
+.wcm-tl-in { border: 1px solid #c8ccd1; background-color: #ffffff; padding: 12px 14px 8px; }
+.wcm-tl-h { font-size: 16px; font-weight: 700; text-align: center; margin-bottom: 10px; }
+.wcm-tl-row { display: grid; grid-template-columns: 150px minmax(0, 1fr); align-items: center; height: 30px; }
+.wcm-tl-l { font-size: 14px; font-weight: 600; padding-inline-end: 10px; white-space: nowrap; }
+.wcm-tl-t { position: relative; height: 30px; border-inline-start: 1px solid #a2a9b1; }
+.wcm-tl-row:nth-child(even) .wcm-tl-t { background-color: #f8f9fa; }
+.wcm-tl-b { position: absolute; top: 6px; height: 18px; background-color: #1a3ec2; color: #ffffff; font-size: 12px; line-height: 18px; text-align: center; white-space: nowrap; overflow: hidden; }
+.wcm-tl-ax .wcm-tl-t { height: 22px; border-top: 1px solid #a2a9b1; background-color: transparent; }
+.wcm-tl-ax { height: 24px; }
+.wcm-tl-k { position: absolute; top: 0; transform: translateX(50%); font-size: 12px; color: #54595d; padding-top: 4px; }
+.wcm-tl-k::before { content: ""; position: absolute; top: -1px; right: 50%; width: 1px; height: 5px; background-color: #a2a9b1; }
+.wcm-tl-cap { font-size: 13px; line-height: 1.5; padding: 5px 4px 2px; }
+
+/* ניווט בתחתית */
+.wcm-nav { margin-top: 18px; border: 1px solid #a2a9b1; background-color: #fdfdfd; font-size: 14px; }
+.wcm-nav-h { background-color: #ccd2f5; text-align: center; font-weight: 700; padding: 3px 8px; }
+.wcm-nav-r { display: grid; grid-template-columns: 120px minmax(0, 1fr); border-top: 2px solid #fdfdfd; }
+.wcm-nav-g { background-color: #dde2fa; font-weight: 700; padding: 3px 10px; text-align: end; }
+.wcm-nav-l { padding: 3px 10px; background-color: #ffffff; }
+
+@media screen and (max-width: 900px) {
+	.wcm-cols { grid-template-columns: minmax(0, 1fr); }
+	.wcm-cats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+	.wcm-cat { border-bottom: 1px solid #eaecf0; }
+}
+@media screen and (max-width: 720px) {
+	.wcm-head { grid-template-columns: minmax(0, 1fr); padding: 14px 14px 12px; }
+	.wcm-title { font-size: 28px; }
+	.wcm-date { text-align: start; white-space: normal; }
+	.wcm-search { grid-column: auto; }
+	.wcm-cats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.wcm-feat-img { float: none; display: block; margin: 0 auto 10px; max-width: 100%; }
+	.wcm-tl-row { grid-template-columns: 96px minmax(0, 1fr); }
+	.wcm-tl-l { font-size: 12px; white-space: normal; line-height: 1.15; }
+	.wcm-tl-b { font-size: 0; }
+	.wcm-tl-k { font-size: 10px; }
+	.wcm-nav-r { grid-template-columns: minmax(0, 1fr); }
+	.wcm-nav-g { text-align: start; }
+}
+
+/* מצב כהה */
+html.skin-theme-clientpref-night .wcm, html.skin-theme-clientpref-night .wcm-title, html.skin-theme-clientpref-night .wcm-sub, html.skin-theme-clientpref-night .wcm-box-h, html.skin-theme-clientpref-night .wcm-date-h, html.skin-theme-clientpref-night .wcm-leaf-d, html.skin-theme-clientpref-night .wcm-tl-h { color: #eaecf0; }
+html.skin-theme-clientpref-night .wcm-date, html.skin-theme-clientpref-night .wcm-quick, html.skin-theme-clientpref-night .wcm-cat-n, html.skin-theme-clientpref-night .wcm-leaf-g, html.skin-theme-clientpref-night .wcm-tl-k { color: #a2a9b1; }
+html.skin-theme-clientpref-night .wcm-head { background-color: #16191d; border-color: #54595d; border-top-color: #5f82ff; }
+html.skin-theme-clientpref-night .wcm-cats { background-color: #101418; border-color: #54595d; }
+html.skin-theme-clientpref-night .wcm-cat { border-color: #3a3f45; }
+html.skin-theme-clientpref-night .wcm-box { background-color: #16191d; border-color: #3a3f45; }
+html.skin-theme-clientpref-night .wcm-box-h { background-color: #1f2a3d; border-bottom-color: #3a3f45; }
+html.skin-theme-clientpref-night .wcm-green > .wcm-box-h { background-color: #1c3328; }
+html.skin-theme-clientpref-night .wcm-sand > .wcm-box-h { background-color: #3a2c1d; }
+html.skin-theme-clientpref-night .wcm-lilac > .wcm-box-h { background-color: #2c2540; }
+html.skin-theme-clientpref-night .wcm-rose > .wcm-box-h { background-color: #3d1f2c; }
+html.skin-theme-clientpref-night .wcm-fact { border-bottom-color: #2a3a32; }
+html.skin-theme-clientpref-night .wcm-fact::before { background-color: #5fbf8f; }
+html.skin-theme-clientpref-night .wcm-feat-img, html.skin-theme-clientpref-night .wcm-pic-img img { background-color: #101418; border-color: #54595d; }
+html.skin-theme-clientpref-night .wcm-leaf { background-color: #101418; border-color: #54595d; }
+html.skin-theme-clientpref-night .wcm-leaf-m { background-color: #8a4622; }
+html.skin-theme-clientpref-night .wcm-tl { background-color: #1f2124; border-color: #54595d; }
+html.skin-theme-clientpref-night .wcm-tl-in { background-color: #101418; border-color: #54595d; }
+html.skin-theme-clientpref-night .wcm-tl-row:nth-child(even) .wcm-tl-t { background-color: #16191d; }
+html.skin-theme-clientpref-night .wcm-tl-t, html.skin-theme-clientpref-night .wcm-tl-ax .wcm-tl-t { border-color: #54595d; }
+html.skin-theme-clientpref-night .wcm-tl-b { background-color: #5f82ff; color: #101418; }
+html.skin-theme-clientpref-night .wcm-tl-k::before { background-color: #54595d; }
+html.skin-theme-clientpref-night .wcm-nav { background-color: #16191d; border-color: #54595d; }
+html.skin-theme-clientpref-night .wcm-nav-h { background-color: #263056; }
+html.skin-theme-clientpref-night .wcm-nav-g { background-color: #1f2a3d; }
+html.skin-theme-clientpref-night .wcm-nav-l { background-color: #101418; }
+html.skin-theme-clientpref-night .wcm-nav-r { border-top-color: #16191d; }
+@media screen and (prefers-color-scheme: dark) {
+	html.skin-theme-clientpref-os .wcm, html.skin-theme-clientpref-os .wcm-title, html.skin-theme-clientpref-os .wcm-sub, html.skin-theme-clientpref-os .wcm-box-h, html.skin-theme-clientpref-os .wcm-date-h, html.skin-theme-clientpref-os .wcm-leaf-d, html.skin-theme-clientpref-os .wcm-tl-h { color: #eaecf0; }
+	html.skin-theme-clientpref-os .wcm-date, html.skin-theme-clientpref-os .wcm-quick, html.skin-theme-clientpref-os .wcm-cat-n, html.skin-theme-clientpref-os .wcm-leaf-g, html.skin-theme-clientpref-os .wcm-tl-k { color: #a2a9b1; }
+	html.skin-theme-clientpref-os .wcm-head { background-color: #16191d; border-color: #54595d; border-top-color: #5f82ff; }
+	html.skin-theme-clientpref-os .wcm-cats { background-color: #101418; border-color: #54595d; }
+	html.skin-theme-clientpref-os .wcm-cat { border-color: #3a3f45; }
+	html.skin-theme-clientpref-os .wcm-box { background-color: #16191d; border-color: #3a3f45; }
+	html.skin-theme-clientpref-os .wcm-box-h { background-color: #1f2a3d; border-bottom-color: #3a3f45; }
+	html.skin-theme-clientpref-os .wcm-green > .wcm-box-h { background-color: #1c3328; }
+	html.skin-theme-clientpref-os .wcm-sand > .wcm-box-h { background-color: #3a2c1d; }
+	html.skin-theme-clientpref-os .wcm-lilac > .wcm-box-h { background-color: #2c2540; }
+	html.skin-theme-clientpref-os .wcm-rose > .wcm-box-h { background-color: #3d1f2c; }
+	html.skin-theme-clientpref-os .wcm-fact { border-bottom-color: #2a3a32; }
+	html.skin-theme-clientpref-os .wcm-fact::before { background-color: #5fbf8f; }
+	html.skin-theme-clientpref-os .wcm-feat-img, html.skin-theme-clientpref-os .wcm-pic-img img { background-color: #101418; border-color: #54595d; }
+	html.skin-theme-clientpref-os .wcm-leaf { background-color: #101418; border-color: #54595d; }
+	html.skin-theme-clientpref-os .wcm-leaf-m { background-color: #8a4622; }
+	html.skin-theme-clientpref-os .wcm-tl { background-color: #1f2124; border-color: #54595d; }
+	html.skin-theme-clientpref-os .wcm-tl-in { background-color: #101418; border-color: #54595d; }
+	html.skin-theme-clientpref-os .wcm-tl-row:nth-child(even) .wcm-tl-t { background-color: #16191d; }
+	html.skin-theme-clientpref-os .wcm-tl-t, html.skin-theme-clientpref-os .wcm-tl-ax .wcm-tl-t { border-color: #54595d; }
+	html.skin-theme-clientpref-os .wcm-tl-b { background-color: #5f82ff; color: #101418; }
+	html.skin-theme-clientpref-os .wcm-tl-k::before { background-color: #54595d; }
+	html.skin-theme-clientpref-os .wcm-nav { background-color: #16191d; border-color: #54595d; }
+	html.skin-theme-clientpref-os .wcm-nav-h { background-color: #263056; }
+	html.skin-theme-clientpref-os .wcm-nav-g { background-color: #1f2a3d; }
+	html.skin-theme-clientpref-os .wcm-nav-l { background-color: #101418; }
+	html.skin-theme-clientpref-os .wcm-nav-r { border-top-color: #16191d; }
+}

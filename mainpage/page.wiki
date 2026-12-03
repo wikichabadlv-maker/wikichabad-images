@@ -1,0 +1,84 @@
+<templatestyles src="דף ראשי/styles.css" />__NOTOC__ __NOEDITSECTION__
+<div class="wcm">
+<div class="wcm-head">
+<div>
+<div class="wcm-title">ברוכים הבאים לוויקיחב״ד</div>
+<div class="wcm-sub">האנציקלופדיה החב״דית, מבוססת מקורות ופתוחה לעריכה. יש בה כיום '''[[מיוחד:כל הדפים|{{NUMBEROFARTICLES}} ערכים]]'''.</div>
+</div>
+<div class="wcm-date"><div class="wcm-date-h">{{#time:xhxjj xjx xhxjY}}</div>{{#time:l}}, {{#time:j בF Y}}</div>
+<div class="wcm-search"><inputbox>
+type=search
+placeholder=חיפוש ערך בוויקיחב״ד
+width=40
+buttonlabel=חיפוש
+break=no
+</inputbox><span class="wcm-quick">[[ויקיחב״ד:ברוכים הבאים|למצטרפים חדשים]] · [[מיוחד:אקראי|ערך אקראי]] · [[מיוחד:כל הדפים|כל הערכים]] · [[מיוחד:שינויים אחרונים|שינויים אחרונים]]</span></div>
+</div>
+<div class="wcm-cats">
+<div class="wcm-cat">[[:קטגוריה:אישים|אישים]]<span class="wcm-cat-n">{{PAGESINCATEGORY:אישים}} ערכים</span></div>
+<div class="wcm-cat">[[:קטגוריה:ספרים וחיבורים|ספרים וחיבורים]]<span class="wcm-cat-n">{{PAGESINCATEGORY:ספרים וחיבורים}} ערכים</span></div>
+<div class="wcm-cat">[[:קטגוריה:מושגים ומבצעים|מושגים ומבצעים]]<span class="wcm-cat-n">{{PAGESINCATEGORY:מושגים ומבצעים}} ערכים</span></div>
+<div class="wcm-cat">[[:קטגוריה:מוסדות וארגונים|מוסדות וארגונים]]<span class="wcm-cat-n">{{PAGESINCATEGORY:מוסדות וארגונים}} ערכים</span></div>
+<div class="wcm-cat">[[:קטגוריה:אירועים ופרשות|אירועים ופרשות]]<span class="wcm-cat-n">{{PAGESINCATEGORY:אירועים ופרשות}} ערכים</span></div>
+<div class="wcm-cat">[[:קטגוריה:ימי השנה העברית|ימי השנה]]<span class="wcm-cat-n">{{PAGESINCATEGORY:ימי השנה העברית}} ערכים</span></div>
+<div class="wcm-cat">[[:קטגוריה:שנים בלוח העברי|שנים]]<span class="wcm-cat-n">{{PAGESINCATEGORY:שנים בלוח העברי}} ערכים</span></div>
+</div>
+<div class="wcm-cols">
+<div>
+<div class="wcm-box">
+<div class="wcm-box-h">[[קובץ:ויקיחב״ד - סמל קריאה.png|20px|link=|alt=|class=wcm-hi]]ערך מומלץ</div>
+<div class="wcm-box-b">
+{{#invoke:דף ראשי|featured|width=200px|max=900}}
+</div>
+</div>
+<div class="wcm-box wcm-green">
+<div class="wcm-box-h">[[קובץ:ויקיחב״ד - סמל מידע.png|20px|link=|alt=|class=wcm-hi]]הידעת?</div>
+<div class="wcm-box-b">
+{{#invoke:דף ראשי|facts|n=4}}
+</div>
+</div>
+</div>
+<div>
+<div class="wcm-box wcm-sand">
+<div class="wcm-box-h">[[קובץ:ויקיחב״ד - סמל עיון.png|20px|link=|alt=|class=wcm-hi]]היום בלוח העברי</div>
+<div class="wcm-box-b">
+<div class="wcm-day">
+<div class="wcm-leaf"><div class="wcm-leaf-m">{{#time:xjF xhxjY}}</div><div class="wcm-leaf-d">{{#time:xhxjj}}</div><div class="wcm-leaf-g">{{#time:j.n.Y}}</div></div>
+<div>
+{{#invoke:דף ראשי|today|n=5}}
+</div>
+</div>
+</div>
+</div>
+<div class="wcm-box wcm-lilac">
+<div class="wcm-box-h">[[קובץ:ויקיחב״ד - סמל תרשים.png|20px|link=|alt=|class=wcm-hi]]תמונה נבחרת</div>
+<div class="wcm-box-b">
+{{#invoke:דף ראשי|picture|width=480px}}
+</div>
+</div>
+</div>
+</div>
+<div class="wcm-box wcm-rose">
+<div class="wcm-box-h">[[קובץ:ויקיחב״ד - סמל מבנה.png|20px|link=|alt=|class=wcm-hi]]שבעת נשיאי חב״ד</div>
+<div class="wcm-box-b">
+<div class="wcm-tl"><div class="wcm-tl-in">
+<div class="wcm-tl-h">שנות חייהם של נשיאי חב״ד, 1745–1994</div>
+<div class="wcm-tl-row"><span class="wcm-tl-l">אדמו"ר הזקן</span><span class="wcm-tl-t"><span class="wcm-tl-b" style="right:1.92%;width:25.77%" title="אדמו"ר הזקן, 1745–1812">1745–1812</span></span></div>
+<div class="wcm-tl-row"><span class="wcm-tl-l">אדמו"ר האמצעי</span><span class="wcm-tl-t"><span class="wcm-tl-b" style="right:12.69%;width:20.77%" title="אדמו"ר האמצעי, 1773–1827">1773–1827</span></span></div>
+<div class="wcm-tl-row"><span class="wcm-tl-l">אדמו"ר הצמח צדק</span><span class="wcm-tl-t"><span class="wcm-tl-b" style="right:18.85%;width:29.62%" title="אדמו"ר הצמח צדק, 1789–1866">1789–1866</span></span></div>
+<div class="wcm-tl-row"><span class="wcm-tl-l">אדמו"ר המהר"ש</span><span class="wcm-tl-t"><span class="wcm-tl-b" style="right:36.15%;width:18.46%" title="אדמו"ר המהר"ש, 1834–1882">1834–1882</span></span></div>
+<div class="wcm-tl-row"><span class="wcm-tl-l">אדמו"ר הרש"ב</span><span class="wcm-tl-t"><span class="wcm-tl-b" style="right:46.15%;width:23.08%" title="אדמו"ר הרש"ב, 1860–1920">1860–1920</span></span></div>
+<div class="wcm-tl-row"><span class="wcm-tl-l">אדמו"ר הריי"צ</span><span class="wcm-tl-t"><span class="wcm-tl-b" style="right:53.85%;width:26.92%" title="אדמו"ר הריי"צ, 1880–1950">1880–1950</span></span></div>
+<div class="wcm-tl-row"><span class="wcm-tl-l">הרבי</span><span class="wcm-tl-t"><span class="wcm-tl-b" style="right:62.31%;width:35.38%" title="הרבי, 1902–1994">1902–1994</span></span></div>
+<div class="wcm-tl-row wcm-tl-ax"><span class="wcm-tl-l"></span><span class="wcm-tl-t"><span class="wcm-tl-k" style="right:3.85%">1750</span><span class="wcm-tl-k" style="right:23.08%">1800</span><span class="wcm-tl-k" style="right:42.31%">1850</span><span class="wcm-tl-k" style="right:61.54%">1900</span><span class="wcm-tl-k" style="right:80.77%">1950</span><span class="wcm-tl-k" style="right:100.00%">2000</span></span></div>
+</div>
+<div class="wcm-tl-cap">תרשים: שנות החיים של כל אחד משבעת נשיאי חב״ד, מאדמו״ר הזקן ועד הרבי. הציר הוא בשנים לספירה הכללית.</div>
+</div>
+</div>
+</div>
+<div class="wcm-nav">
+<div class="wcm-nav-h">ויקיחב״ד</div>
+<div class="wcm-nav-r"><div class="wcm-nav-g">קריאה</div><div class="wcm-nav-l">[[מיוחד:כל הדפים|כל הערכים]] · [[מיוחד:אקראי|ערך אקראי]] · [[:קטגוריה:אישים|אישים]] · [[:קטגוריה:ספרים וחיבורים|ספרים וחיבורים]] · [[:קטגוריה:ימי השנה העברית|ימי השנה העברית]]</div></div>
+<div class="wcm-nav-r"><div class="wcm-nav-g">השתתפות</div><div class="wcm-nav-l">[[ויקיחב״ד:ברוכים הבאים|ברוכים הבאים]] · [[ויקיחב״ד:ארגז חול|ארגז חול]] · [[מיוחד:שינויים אחרונים|שינויים אחרונים]] · [[שיחת משתמש:הנהלה|פנייה להנהלה]]</div></div>
+</div>
+</div>

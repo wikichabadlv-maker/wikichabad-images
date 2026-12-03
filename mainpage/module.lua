@@ -71,6 +71,10 @@ function p.featured(frame)
 	local content = t and t:getContent()
 	if not content then return '[[' .. title .. ']]' end
 	local img = infobox(content, 'תמונה')
+	if img and img:find('{{', 1, true) then img = nil end
+	if not img then
+		img = content:match('%[%[קובץ:([^|%]]+)')
+	end
 	local text = shorten(lead(content) or '', tonumber(frame.args.max) or 950)
 	local out = {}
 	if img then
@@ -90,6 +94,7 @@ function p.picture(frame)
 	if not content then return '' end
 	local img = infobox(content, 'תמונה')
 	local cap = infobox(content, 'כיתוב') or ''
+	if img and img:find('{{', 1, true) then img = nil end
 	if not img then return '' end
 	cap = clean(cap)
 	return '<div class="wcm-pic-img">[[קובץ:' .. img .. '|' .. (frame.args.width or '520px') .. '|link=' .. title .. '|alt=' .. cap .. ']]</div>\n'
