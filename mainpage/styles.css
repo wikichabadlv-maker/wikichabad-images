@@ -56,6 +56,8 @@
 .wcm-feat-media img { max-width: 100%; height: auto; max-height: 340px; width: auto; }
 .wcm-feat-name { font-size: 28px; font-weight: 700; line-height: 1.2; margin-bottom: 8px; }
 .wcm-feat-text { font-size: 15.5px; line-height: 1.7; }
+.wcm-feat-name a, .wcm-feat-name a:visited { color: #202122; }
+.wcm-facts .wcm-fact:nth-last-child(-n+3) { border-bottom: 0; }
 .wcm-sub-h { font-size: 17px; font-weight: 700; margin: 18px 0 10px; padding-top: 12px; border-top: 1px solid #eaecf0; }
 .wcm-minis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
 .wcm-mini { border: 1px solid #eaecf0; }
@@ -149,6 +151,7 @@ html.skin-theme-clientpref-night .wcm-today-big { color: #d08a5c; }
 html.skin-theme-clientpref-night .wcm-today li { border-inline-start-color: #4a3a2c; }
 html.skin-theme-clientpref-night .wcm-today li::before { background-color: #d08a5c; }
 html.skin-theme-clientpref-night .wcm-fact-n { color: #5fbf8f; }
+html.skin-theme-clientpref-night .wcm-feat-name a, html.skin-theme-clientpref-night .wcm-feat-name a:visited { color: #eaecf0; }
 html.skin-theme-clientpref-night .wcm-tl-tr, html.skin-theme-clientpref-night .wcm-tl-ax { border-color: #54595d; }
 html.skin-theme-clientpref-night .wcm-tl-g { border-left-color: #3a3f45; }
 html.skin-theme-clientpref-night .wcm-tl-b, html.skin-theme-clientpref-night .wcm-tl-i { background-color: #8a6fc4; color: #101418; }
@@ -177,6 +180,7 @@ html.skin-theme-clientpref-night .wcm-nav-r { border-top-color: #16191d; }
 	html.skin-theme-clientpref-os .wcm-today li { border-inline-start-color: #4a3a2c; }
 	html.skin-theme-clientpref-os .wcm-today li::before { background-color: #d08a5c; }
 	html.skin-theme-clientpref-os .wcm-fact-n { color: #5fbf8f; }
+	html.skin-theme-clientpref-os .wcm-feat-name a, html.skin-theme-clientpref-os .wcm-feat-name a:visited { color: #eaecf0; }
 	html.skin-theme-clientpref-os .wcm-tl-tr, html.skin-theme-clientpref-os .wcm-tl-ax { border-color: #54595d; }
 	html.skin-theme-clientpref-os .wcm-tl-g { border-left-color: #3a3f45; }
 	html.skin-theme-clientpref-os .wcm-tl-b, html.skin-theme-clientpref-os .wcm-tl-i { background-color: #8a6fc4; color: #101418; }

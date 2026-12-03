@@ -56,6 +56,8 @@
 .wcm-feat-media img { max-width: 100%; height: auto; max-height: 340px; width: auto; }
 .wcm-feat-name { font-size: 28px; font-weight: 700; line-height: 1.2; margin-bottom: 8px; }
 .wcm-feat-text { font-size: 15.5px; line-height: 1.7; }
+.wcm-feat-name a, .wcm-feat-name a:visited { color: #202122; }
+.wcm-facts .wcm-fact:nth-last-child(-n+3) { border-bottom: 0; }
 .wcm-sub-h { font-size: 17px; font-weight: 700; margin: 18px 0 10px; padding-top: 12px; border-top: 1px solid #eaecf0; }
 .wcm-minis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
 .wcm-mini { border: 1px solid #eaecf0; }
