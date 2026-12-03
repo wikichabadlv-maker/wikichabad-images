@@ -91,7 +91,7 @@
 .wcm-tl-g { position: absolute; top: 0; bottom: 26px; width: 0; border-left: 1px dashed #dcdfe3; }
 .wcm-tl-r { position: relative; height: 34px; }
 .wcm-tl-b { position: absolute; top: 7px; height: 20px; background-color: #6b4ba1; color: #ffffff; font-size: 12.5px; font-weight: 600; line-height: 20px; text-align: center; white-space: nowrap; overflow: hidden; }
-.wcm-tl-r:last-of-type .wcm-tl-b { background-color: #1a3ec2; }
+.wcm-tl-r:nth-of-type(7) .wcm-tl-b { background-color: #1a3ec2; }
 .wcm-tl-ax { position: relative; height: 26px; border-top: 1px solid #a2a9b1; }
 .wcm-tl-k { position: absolute; top: 4px; transform: translateX(50%); font-size: 12px; color: #54595d; }
 .wcm-tl-cap { font-size: 13px; color: #54595d; margin-top: 6px; }
@@ -152,7 +152,7 @@ html.skin-theme-clientpref-night .wcm-fact-n { color: #5fbf8f; }
 html.skin-theme-clientpref-night .wcm-tl-tr, html.skin-theme-clientpref-night .wcm-tl-ax { border-color: #54595d; }
 html.skin-theme-clientpref-night .wcm-tl-g { border-left-color: #3a3f45; }
 html.skin-theme-clientpref-night .wcm-tl-b, html.skin-theme-clientpref-night .wcm-tl-i { background-color: #8a6fc4; color: #101418; }
-html.skin-theme-clientpref-night .wcm-tl-r:last-of-type .wcm-tl-b { background-color: #5f82ff; }
+html.skin-theme-clientpref-night .wcm-tl-r:nth-of-type(7) .wcm-tl-b { background-color: #5f82ff; }
 html.skin-theme-clientpref-night .wcm-nav { background-color: #16191d; border-color: #54595d; }
 html.skin-theme-clientpref-night .wcm-nav-h { background-color: #263056; }
 html.skin-theme-clientpref-night .wcm-nav-g { background-color: #1f2a3d; }
@@ -180,7 +180,7 @@ html.skin-theme-clientpref-night .wcm-nav-r { border-top-color: #16191d; }
 	html.skin-theme-clientpref-os .wcm-tl-tr, html.skin-theme-clientpref-os .wcm-tl-ax { border-color: #54595d; }
 	html.skin-theme-clientpref-os .wcm-tl-g { border-left-color: #3a3f45; }
 	html.skin-theme-clientpref-os .wcm-tl-b, html.skin-theme-clientpref-os .wcm-tl-i { background-color: #8a6fc4; color: #101418; }
-	html.skin-theme-clientpref-os .wcm-tl-r:last-of-type .wcm-tl-b { background-color: #5f82ff; }
+	html.skin-theme-clientpref-os .wcm-tl-r:nth-of-type(7) .wcm-tl-b { background-color: #5f82ff; }
 	html.skin-theme-clientpref-os .wcm-nav { background-color: #16191d; border-color: #54595d; }
 	html.skin-theme-clientpref-os .wcm-nav-h { background-color: #263056; }
 	html.skin-theme-clientpref-os .wcm-nav-g { background-color: #1f2a3d; }

@@ -19,7 +19,7 @@
 .wcm-tl-tr, .wcm-tl-ax { border-color: #54595d; }
 .wcm-tl-g { border-left-color: #3a3f45; }
 .wcm-tl-b, .wcm-tl-i { background-color: #8a6fc4; color: #101418; }
-.wcm-tl-r:last-of-type .wcm-tl-b { background-color: #5f82ff; }
+.wcm-tl-r:nth-of-type(7) .wcm-tl-b { background-color: #5f82ff; }
 .wcm-nav { background-color: #16191d; border-color: #54595d; }
 .wcm-nav-h { background-color: #263056; }
 .wcm-nav-g { background-color: #1f2a3d; }

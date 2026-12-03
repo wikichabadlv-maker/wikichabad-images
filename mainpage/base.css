@@ -91,7 +91,7 @@
 .wcm-tl-g { position: absolute; top: 0; bottom: 26px; width: 0; border-left: 1px dashed #dcdfe3; }
 .wcm-tl-r { position: relative; height: 34px; }
 .wcm-tl-b { position: absolute; top: 7px; height: 20px; background-color: #6b4ba1; color: #ffffff; font-size: 12.5px; font-weight: 600; line-height: 20px; text-align: center; white-space: nowrap; overflow: hidden; }
-.wcm-tl-r:last-of-type .wcm-tl-b { background-color: #1a3ec2; }
+.wcm-tl-r:nth-of-type(7) .wcm-tl-b { background-color: #1a3ec2; }
 .wcm-tl-ax { position: relative; height: 26px; border-top: 1px solid #a2a9b1; }
 .wcm-tl-k { position: absolute; top: 4px; transform: translateX(50%); font-size: 12px; color: #54595d; }
 .wcm-tl-cap { font-size: 13px; color: #54595d; margin-top: 6px; }
