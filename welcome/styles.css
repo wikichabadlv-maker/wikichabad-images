@@ -7,7 +7,7 @@
 /* פתיח */
 .wcw-hero { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 36px; align-items: center; border: 1px solid #c8ccd1; border-top: 4px solid #1a3ec2; background-color: #f8f9fa; padding: 24px 26px 22px; }
 .wcw-kicker { font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: #54595d; }
-.wcw-title { font-size: 46px; font-weight: 700; line-height: 1.12; margin: 6px 0 12px; color: #202122; }
+.wcw-title { font-family: "Frank Ruhl Libre", "Linux Libertine", "Georgia", "Times", serif; font-size: 46px; font-weight: 700; line-height: 1.12; margin: 6px 0 12px; color: #202122; }
 .wcw-lead { font-size: 18px; line-height: 1.6; color: #202122; max-width: 40em; }
 .wcw-search { margin: 18px 0 10px; }
 .wcw-search .mw-inputbox-centered, .wcw-create .mw-inputbox-centered { margin: 0; text-align: start; }
