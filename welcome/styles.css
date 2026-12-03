@@ -108,4 +108,6 @@ html.skin-theme-clientpref-night .wcw-foot { border-bottom-color: #5f82ff; }
 html.skin-theme-clientpref-night .wcw-glance-h { background-color: #5f82ff; color: #101418; }
 html.skin-theme-clientpref-night .wcw-step-n, html.skin-theme-clientpref-night .wcw-pillar-n { color: #7f9bff; }
 html.skin-theme-clientpref-night .wcw-pillar { border-top-color: #a2a9b1; }
-html.skin-theme-clientpref-night .wcw-hero, html.skin-theme-clientpref-night .wcw-h, html.skin-theme-clientpref-night .wcw-glance, html.skin-theme-clientpref-night .wcw-glance-row, html.skin-theme-clientpref-night .wcw-steps, html.skin-theme-clientpref-night .wcw-step, html.skin-theme-clientpref-night .wcw-topics, html.skin-theme-clientpref-night .wcw-topic, html.skin-theme-clientpref-night .wcw-card { border-color: #54595d; }
+html.skin-theme-clientpref-night .wcw-h, html.skin-theme-clientpref-night .wcw-glance, html.skin-theme-clientpref-night .wcw-glance-row, html.skin-theme-clientpref-night .wcw-steps, html.skin-theme-clientpref-night .wcw-step, html.skin-theme-clientpref-night .wcw-topics, html.skin-theme-clientpref-night .wcw-topic { border-color: #54595d; }
+html.skin-theme-clientpref-night .wcw-hero { border-bottom-color: #54595d; }
+html.skin-theme-clientpref-night .wcw-card { border-left-color: #54595d; border-right-color: #54595d; border-bottom-color: #54595d; }
