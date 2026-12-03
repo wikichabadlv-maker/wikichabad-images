@@ -2,7 +2,7 @@
 <div class="wcw">
 <div class="wcw-hero">
 <div class="wcw-hero-text">
-<div class="wcw-kicker">דף פתיחה לקוראים ולכותבים חדשים</div>
+<div class="wcw-hero-logo"><span class="wcw-logo-day">[[קובץ:ויקיחב״ד - סמליל.png|210px|link=עמוד ראשי|alt=ויקיחב״ד, האנציקלופדיה החב״דית]]</span><span class="wcw-logo-night">[[קובץ:ויקיחב״ד - סמליל לרקע כהה.png|210px|link=עמוד ראשי|alt=ויקיחב״ד, האנציקלופדיה החב״דית]]</span></div>
 <div class="wcw-title">ברוכים הבאים לוויקיחב״ד</div>
 <div class="wcw-lead">ויקיחב״ד היא אנציקלופדיה חב״דית מבוססת מקורות, הנכתבת ומתעדכנת בשיתוף. בדף זה תמצאו את מה שצריך כדי לקרוא ולחפש, לתקן ולהשלים, ולכתוב ערכים חדשים.</div>
 <div class="wcw-search"><inputbox>
@@ -14,21 +14,16 @@ break=no
 </inputbox></div>
 <div class="wcw-quick">[[עמוד ראשי]] · [[Special:Random|ערך אקראי]] · [[Special:AllPages|כל הערכים]] · [[Special:RecentChanges|שינויים אחרונים]]</div>
 </div>
-<div class="wcw-hero-logo"><span class="wcw-logo-day">[[קובץ:ויקיחב״ד - סמליל.png|290px|link=עמוד ראשי|alt=ויקיחב״ד, האנציקלופדיה החב״דית]]</span><span class="wcw-logo-night">[[קובץ:ויקיחב״ד - סמליל לרקע כהה.png|290px|link=עמוד ראשי|alt=ויקיחב״ד, האנציקלופדיה החב״דית]]</span></div>
+<div class="wcw-mosaic">
+<div class="wcw-m1">[[קובץ:כינוס_השלוחים_העולמי.webp|600px|link=כינוס השלוחים העולמי|alt=כינוס השלוחים העולמי]]</div>
+<div class="wcw-m2">[[קובץ:שמחת_תורה_-_ריקודים_עם_ספר_תורה_בהקפות_שניות_בכפר_חב_ד,_תשפ_ז.webp|360px|link=שמחת תורה|alt=הקפות שניות בכפר חב״ד]]</div>
+<div class="wcw-m3">[[קובץ:מרכז חב-ד העולמי 770.JPG|360px|link=ישיבת תומכי תמימים ליובאוויטש (המרכזית – 770)|alt=בניין 770 בברוקלין]]</div>
+<div class="wcw-mcap">כינוס השלוחים העולמי · הקפות שניות בכפר חב״ד · בניין 770 בברוקלין</div>
 </div>
-
-<div class="wcw-strip">
-<gallery mode="packed" heights="128">
-קובץ:כינוס_השלוחים_העולמי.webp|[[כינוס השלוחים העולמי]]
-קובץ:שמחת_תורה_-_ריקודים_עם_ספר_תורה_בהקפות_שניות_בכפר_חב_ד,_תשפ_ז.webp|[[שמחת תורה|הקפות שניות בכפר חב״ד]]
-קובץ:ספר_התניא_-_דף_השער_של_התניא,_הוצאת_קה_ת,_ברוקלין_תשט_ז_(1956).webp|[[ספר התניא]]
-קובץ:הזאל_הגדול_(ליובאוויטש)_-_הכניסה_לזאל_הגדול_המשוחזר_בחצר_נשיאי_חב_ד_בליובאו.webp|[[הזאל הגדול (ליובאוויטש)|הזאל הגדול בליובאוויטש]]
-קובץ:חלוקת_דולרים_-_הרבי_מחלק_דולרים_לצדקה_במבוא_הכניסה_ל-770,_29_ביולי_1990_(ז'.webp|[[חלוקת דולרים]]
-</gallery>
 </div>
 
 <div class="wcw-box wcw-blue" id="מהי">
-<div class="wcw-box-h">מהי ויקיחב״ד?</div>
+<div class="wcw-box-h">[[קובץ:ויקיחב״ד - סמל מידע.png|20px|link=|alt=|class=wcw-hi]]מהי ויקיחב״ד?</div>
 <div class="wcw-box-b wcw-about">
 <div class="wcw-about-text">
 ויקיחב״ד היא אנציקלופדיה מקוונת המוקדשת לחסידות חב״ד: לנשיאיה ולתורתם, לחסידים ולאישים, לספרים ולחיבורים, למושגים, למוסדות ולארגונים, לאירועים ולימי השנה. הערכים נכתבים על פי מקורות כתובים ומתועדים, וכל עובדה מלווה בהערת שוליים המפנה אל מקורה, כדי שכל קורא יוכל לבדוק אותה בעצמו.
@@ -55,7 +50,7 @@ break=no
 </div>
 
 <div class="wcw-box wcw-green" id="להתחיל">
-<div class="wcw-box-h">שלוש דרכים להתחיל</div>
+<div class="wcw-box-h">[[קובץ:ויקיחב״ד - סמל התחלה.png|20px|link=|alt=|class=wcw-hi]]שלוש דרכים להתחיל</div>
 <div class="wcw-box-b">
 <div class="wcw-cards">
 <div class="wcw-card">
@@ -90,7 +85,7 @@ break=no
 </div>
 
 <div class="wcw-box wcw-sand" id="מבנה">
-<div class="wcw-box-h">מבנה של ערך</div>
+<div class="wcw-box-h">[[קובץ:ויקיחב״ד - סמל מבנה.png|20px|link=|alt=|class=wcw-hi]]מבנה של ערך</div>
 <div class="wcw-box-b wcw-anat">
 <div class="wcw-fig wcw-anat-fig">
 <div class="wcw-fig-in">
@@ -125,7 +120,7 @@ break=no
 </div>
 
 <div class="wcw-box wcw-lilac" id="עריכה">
-<div class="wcw-box-h">קל לערוך</div>
+<div class="wcw-box-h">[[קובץ:ויקיחב״ד - סמל זרימה.png|20px|link=|alt=|class=wcw-hi]]קל לערוך</div>
 <div class="wcw-box-b">
 <div class="wcw-fig wcw-flow-fig">
 <div class="wcw-fig-in">
@@ -145,7 +140,7 @@ break=no
 </div>
 
 <div class="wcw-sec" id="עקרונות">
-<div class="wcw-h">עקרונות היסוד</div>
+<div class="wcw-h">[[קובץ:ויקיחב״ד - סמל עקרונות.png|20px|link=|alt=|class=wcw-hi]]עקרונות היסוד</div>
 <div class="wcw-pillars">
 <div class="wcw-pillar"><div class="wcw-pillar-n">א</div><div class="wcw-pillar-h">אנציקלופדיה</div><div class="wcw-pillar-t">ערכים עובדתיים ומקיפים על אישים, ספרים, מושגים, מוסדות, אירועים ותאריכים. לא במה לדעות, לפרסום או לחידושים אישיים.</div></div>
 <div class="wcw-pillar"><div class="wcw-pillar-n">ב</div><div class="wcw-pillar-h">מבוססת מקורות</div><div class="wcw-pillar-t">כל עובדה נשענת על מקור פומבי שאפשר לבדוק, בהערת שוליים מדויקת. טענה ללא מקור מסומנת "דרוש מקור".</div></div>
@@ -156,12 +151,12 @@ break=no
 </div>
 
 <div class="wcw-sec" id="עיון">
-<div class="wcw-h">עיון לפי נושאים</div>
+<div class="wcw-h">[[קובץ:ויקיחב״ד - סמל עיון.png|20px|link=|alt=|class=wcw-hi]]עיון לפי נושאים</div>
 <div class="wcw-topics">
 <div class="wcw-topic">[[קובץ:הרב_אברהם_פאריז.webp|x150px|link=:קטגוריה:אישים|alt=]]<div class="wcw-topic-in"><div class="wcw-topic-h">[[:קטגוריה:אישים|אישים]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:אישים}} ערכים</div><div class="wcw-topic-t">נשיאי חב״ד ובני ביתם, חסידים, רבנים, משפיעים ושלוחים.</div></div></div>
 <div class="wcw-topic">[[קובץ:שער_הכרך_השני_של_לקוטי_שיחות_,_הוצאה_ששית.webp|x150px|link=:קטגוריה:ספרים וחיבורים|alt=]]<div class="wcw-topic-in"><div class="wcw-topic-h">[[:קטגוריה:ספרים וחיבורים|ספרים וחיבורים]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:ספרים וחיבורים}} ערכים</div><div class="wcw-topic-t">ספרי היסוד של תורת החסידות, מאמרים, קונטרסים וכתבי עת.</div></div></div>
 <div class="wcw-topic">[[קובץ:התוועדות.jpg|x150px|link=:קטגוריה:מושגים ומבצעים|alt=]]<div class="wcw-topic-in"><div class="wcw-topic-h">[[:קטגוריה:מושגים ומבצעים|מושגים ומבצעים]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:מושגים ומבצעים}} ערכים</div><div class="wcw-topic-t">מושגי יסוד בחסידות, מנהגים ומבצעי הרבי.</div></div></div>
-<div class="wcw-topic">[[קובץ:770Lubavitch.JPG|x150px|link=:קטגוריה:מוסדות וארגונים|alt=]]<div class="wcw-topic-in"><div class="wcw-topic-h">[[:קטגוריה:מוסדות וארגונים|מוסדות וארגונים]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:מוסדות וארגונים}} ערכים</div><div class="wcw-topic-t">ישיבות, מוסדות חינוך, הוצאות ספרים וארגוני חב״ד.</div></div></div>
+<div class="wcw-topic">[[קובץ:מרכז חב-ד העולמי 770.JPG|x150px|link=:קטגוריה:מוסדות וארגונים|alt=]]<div class="wcw-topic-in"><div class="wcw-topic-h">[[:קטגוריה:מוסדות וארגונים|מוסדות וארגונים]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:מוסדות וארגונים}} ערכים</div><div class="wcw-topic-t">ישיבות, מוסדות חינוך, הוצאות ספרים וארגוני חב״ד.</div></div></div>
 <div class="wcw-topic">[[קובץ:כינוס_השלוחים_העולמי.webp|x150px|link=:קטגוריה:אירועים ופרשות|alt=]]<div class="wcw-topic-in"><div class="wcw-topic-h">[[:קטגוריה:אירועים ופרשות|אירועים ופרשות]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:אירועים ופרשות}} ערכים</div><div class="wcw-topic-t">מאסרים וגאולות, משפטים, ביקורים ונקודות מפנה.</div></div></div>
 <div class="wcw-topic wcw-topic-cal"><div class="wcw-leaf"><div class="wcw-leaf-top">יום {{#time:l|now}}</div><div class="wcw-leaf-d">{{#time:xhxjj|now}}</div><div class="wcw-leaf-m">{{#time:xjF|now}} {{#time:xhxjY|now}}</div></div><div class="wcw-topic-in"><div class="wcw-topic-h">[[:קטגוריה:ימי השנה העברית|ימי השנה]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:ימי השנה העברית}} ערכים</div><div class="wcw-topic-t">מה אירע בכל יום בלוח העברי. היום: [[{{#time:xhxjj|now}} {{#time:xjx|now}}]].</div></div></div>
 <div class="wcw-topic wcw-topic-cal"><div class="wcw-leaf wcw-leaf-y"><div class="wcw-leaf-top">שנים</div><div class="wcw-leaf-d">תש״י</div><div class="wcw-leaf-m">(1949/1950)</div></div><div class="wcw-topic-in"><div class="wcw-topic-h">[[:קטגוריה:שנים בלוח העברי|שנים בלוח העברי]]</div><div class="wcw-topic-c">{{PAGESINCATEGORY:שנים בלוח העברי}} ערכים</div><div class="wcw-topic-t">אירועי כל שנה, בדגש על שנות נשיאות נשיאי חב״ד.</div></div></div>
@@ -170,7 +165,7 @@ break=no
 </div>
 
 <div class="wcw-box wcw-rose" id="עזרה">
-<div class="wcw-box-h">שאלות ועזרה</div>
+<div class="wcw-box-h">[[קובץ:ויקיחב״ד - סמל עזרה.png|20px|link=|alt=|class=wcw-hi]]שאלות ועזרה</div>
 <div class="wcw-box-b">
 יש לכם שאלה על ערך מסוים? כתבו אותה בדף השיחה של הערך, ועורכים אחרים ישיבו לכם שם. לשאלות כלליות, להצעות ולדיווח על תקלות אפשר לפנות אל [[שיחת משתמש:הנהלה|הנהלת ויקיחב״ד]]. כדי לקבל הודעות, לעקוב אחרי ערכים ולצבור היסטוריית עריכות משלכם, מומלץ [[Special:CreateAccount|להירשם לאתר]]. ההרשמה חינמית ואורכת דקה.
 </div>
