@@ -2,7 +2,7 @@
 -- תכנים מתחלפים לדף הראשי: ערך מומלץ, תמונה נבחרת, אירועי היום בלוח העברי, הידעת.
 -- הרשימות נמצאות ב[[יחידה:דף ראשי/נתונים]].
 local p = {}
-local data = mw.loadData('Module:דף ראשי/נתונים')
+local data = require('Module:דף ראשי/נתונים')
 local lang = mw.language.getContentLanguage()
 
 local function dayIndex(offset)
@@ -28,6 +28,17 @@ local function clean(s)
 	s = s:gsub('%[%[קובץ:[^%[%]]-%]%]', '')
 	s = s:gsub('%s+', ' ')
 	return mw.text.trim(s)
+end
+
+-- קישורים לערכים שעדיין אינם קיימים מוצגים כטקסט רגיל
+local function unredlink(s)
+	return (s:gsub('%[%[([^%[%]|]+)|?([^%[%]]*)%]%]', function(target, label)
+		local t = mw.title.new(target)
+		if t and t.namespace == 0 and not t.exists then
+			return label ~= '' and label or target
+		end
+		return nil
+	end))
 end
 
 local function shorten(s, max)
@@ -75,7 +86,7 @@ function p.featured(frame)
 	if not img then
 		img = content:match('%[%[קובץ:([^|%]]+)')
 	end
-	local text = shorten(lead(content) or '', tonumber(frame.args.max) or 950)
+	local text = unredlink(shorten(lead(content) or '', tonumber(frame.args.max) or 950))
 	local out = {}
 	if img then
 		table.insert(out, '[[קובץ:' .. img .. '|' .. (frame.args.width or '170px') .. '|link=' .. title .. '|alt=' .. title .. '|class=wcm-feat-img]]')
@@ -128,7 +139,7 @@ function p.today(frame)
 	end
 	local out = {}
 	for _, s in ipairs(chosen) do
-		table.insert(out, '* ' .. shorten(s, 260))
+		table.insert(out, '* ' .. unredlink(shorten(s, 260)))
 	end
 	if #out == 0 then
 		return "''אין אירועים רשומים לתאריך זה. ראו [[" .. title .. "]].''"
