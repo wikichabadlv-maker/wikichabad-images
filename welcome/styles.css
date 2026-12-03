@@ -60,7 +60,7 @@
 .wcw-fig-cap { font-size: 13px; line-height: 1.5; padding: 5px 4px 2px; color: #202122; }
 
 /* מהי + תרשים עמודות */
-.wcw-about { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 26px; align-items: start; }
+.wcw-about { display: flow-root; }
 .wcw-about-text p { font-size: 16px; }
 .wcw-thumb { float: left; clear: left; margin: 2px 18px 10px 0; padding: 3px; background: #f8f9fa; border: 1px solid #c8ccd1; width: 228px; }
 .wcw-thumb-in { background: #fff; border: 1px solid #c8ccd1; padding: 10px 2px; text-align: center; line-height: 0; }
