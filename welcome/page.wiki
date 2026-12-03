@@ -14,7 +14,7 @@ break=no
 </inputbox></div>
 <div class="wcw-quick">[[עמוד ראשי]] · [[Special:Random|ערך אקראי]] · [[Special:AllPages|כל הערכים]] · [[Special:RecentChanges|שינויים אחרונים]]</div>
 </div>
-<div class="wcw-hero-logo">[[קובץ:ויקיחב״ד - סמליל.png|290px|link=עמוד ראשי|alt=ויקיחב״ד, האנציקלופדיה החב״דית]]</div>
+<div class="wcw-hero-logo"><span class="wcw-logo-day">[[קובץ:ויקיחב״ד - סמליל.png|290px|link=עמוד ראשי|alt=ויקיחב״ד, האנציקלופדיה החב״דית]]</span><span class="wcw-logo-night">[[קובץ:ויקיחב״ד - סמליל לרקע כהה.png|290px|link=עמוד ראשי|alt=ויקיחב״ד, האנציקלופדיה החב״דית]]</span></div>
 </div>
 
 <div class="wcw-sec" id="מהי">

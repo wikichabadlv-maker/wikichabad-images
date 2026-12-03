@@ -18,6 +18,7 @@
 .wcw-quick a { font-weight: 600; }
 .wcw-hero-logo { text-align: center; padding: 6px 0 0; }
 .wcw-hero-logo img { max-width: 100%; height: auto; }
+.wcw-logo-night { display: none; }
 
 /* כותרות פרקים */
 .wcw-sec { padding: 26px 4px 6px; }
@@ -112,3 +113,9 @@ html.skin-theme-clientpref-night .wcw-pillar { border-top-color: #a2a9b1; }
 html.skin-theme-clientpref-night .wcw-h, html.skin-theme-clientpref-night .wcw-glance, html.skin-theme-clientpref-night .wcw-glance-row, html.skin-theme-clientpref-night .wcw-steps, html.skin-theme-clientpref-night .wcw-step, html.skin-theme-clientpref-night .wcw-topics, html.skin-theme-clientpref-night .wcw-topic { border-color: #54595d; }
 html.skin-theme-clientpref-night .wcw-hero { border-bottom-color: #54595d; }
 html.skin-theme-clientpref-night .wcw-card { border-left-color: #54595d; border-right-color: #54595d; border-bottom-color: #54595d; }
+html.skin-theme-clientpref-night .wcw-logo-day { display: none; }
+html.skin-theme-clientpref-night .wcw-logo-night { display: inline; }
+@media screen and (prefers-color-scheme: dark) {
+	html.skin-theme-clientpref-os .wcw-logo-day { display: none; }
+	html.skin-theme-clientpref-os .wcw-logo-night { display: inline; }
+}
